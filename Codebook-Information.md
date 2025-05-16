@@ -7,3 +7,6 @@ The first organizing level of the codebook are the **dimensions**. The codebook 
 1. dimension 1
 1. dimension 2
 1. dimension 3
+
+# Code Level 1
+Under each of the dimensions above are Level 1 codes. These codes....
