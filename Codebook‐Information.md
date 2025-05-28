@@ -11,10 +11,10 @@ The highest organizing level of the codebook are the **dimensions**. The codeboo
 
 | Dimension      | Description    | 
 | :---           | :---           | 
-| `Technology`   | Descriptions pertaining to the technology or its components that describe key elements—such as how they are developed, structured, or how they enable the technology's operations. | 
-| `Communities`  | Descriptions about communities, entities, or individuals that may be directly or indirectly impacted by, or create an impact through, the use or development of a technology. | 
-| `Impact`       | Descriptions about the direct or indirect effects of developing or using the technology (including potential impacts) on human, society, environment, or other relevant areas. | 
-| `Impact-scope` | Descriptions about the scale or reach of the technology's impact, including how widely or deeply it affects different communities. | 
+| [`Technology`](https://github.com/pearce-nyu/coding-pre-post/wiki/Dimension%E2%80%90Technology)   | Descriptions pertaining to the technology or its components that describe key elements—such as how they are developed, structured, or how they enable the technology's operations. | 
+| [`Communities`](https://github.com/pearce-nyu/coding-pre-post/wiki/Dimension%E2%80%90Communities)  | Descriptions about communities, entities, or individuals that may be directly or indirectly impacted by, or create an impact through, the use or development of a technology. | 
+| [`Impact`](https://github.com/pearce-nyu/coding-pre-post/wiki/Dimension%E2%80%90Impact)       | Descriptions about the direct or indirect effects of developing or using the technology (including potential impacts) on human, society, environment, or other relevant areas. | 
+| [`Impact-scope`](https://github.com/pearce-nyu/coding-pre-post/wiki/Dimension%E2%80%90Impact%E2%80%90Scope) | Descriptions about the scale or reach of the technology's impact, including how widely or deeply it affects different communities. | 
 
 
 # Notes
