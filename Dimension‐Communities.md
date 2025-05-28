@@ -1,0 +1,1 @@
+Descriptions about communities, entities, or individuals that may be directly or indirectly impacted by, or create an impact through, the use or development of a technology.
