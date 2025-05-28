@@ -1,0 +1,1 @@
+Descriptions about the scale or reach of the technology's impact, including how widely or deeply it affects different communities.
