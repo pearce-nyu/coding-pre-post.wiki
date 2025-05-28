@@ -1,6 +1,8 @@
 This page describes the current state of the pre-/post-test codebook. 
 
-**For codebook developers:** This page needs to be updated whenever the codebook is updated.
+## Notes
+1. _**For codebook developers:** This page needs to be updated whenever the codebook is updated._
+1. _These organizing levels may change over time based on feedback from codebook developers and users._
 
 # Dimensions
 The first organizing level of the codebook are the **dimensions**. The codebook is currently composed of three (3) dimensions:
