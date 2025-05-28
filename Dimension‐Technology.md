@@ -1,0 +1,1 @@
+Descriptions pertaining to the technology or its components that describe key elements—such as how they are developed, structured, or how they enable the technology's operations.
