@@ -1,0 +1,1 @@
+Descriptions about the direct or indirect effects of developing or using the technology (including potential impacts) on human, society, environment, or other relevant areas.
