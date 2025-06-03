@@ -1,4 +1,4 @@
-This page describes the current state of the pre-/post-test codebook. 
+This page describes the current state of the pre-/post-test codebook and how to use it to code student responses to the PEaRCE pre-/post-tests. 
 
 # Overview
 The codebook is organized by _categories_, each with their respective levels of _sub-categories_. These categories are used to tag student responses to the pre-/post-test questions. Currently, the **level of analysis** for tagging student responses is at the **sentence/phrase** level — in other words, student responses are split by sentence and each sentence is tagged with the appropriate category(ies) (_Note: A sentence can be tagged with multiple categories_). 
