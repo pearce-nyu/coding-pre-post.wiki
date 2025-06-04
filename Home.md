@@ -4,5 +4,5 @@ See the links below for the relevant coding materials, such as information on th
 
 1. [Codebook information](https://github.com/pearce-nyu/coding-pre-post/wiki/Codebook%E2%80%90Information)
 1. [Coding tool]()
-1. [Codebook training]()
+1. [Codebook training](https://github.com/pearce-nyu/coding-pre-post/wiki/Codebook%E2%80%90Training)
 
