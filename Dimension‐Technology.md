@@ -278,3 +278,8 @@ The **Documentation** sub-category is a Level-1 sub-category under **Technology*
 
 Example excerpts for **`Documentation`**:
 * > [s24-320e-29]: _"- Furthermore, due to the market benefits they released the product too soon without having any specific documentation and reports."_
+
+
+# Notes
+1. _**For codebook developers:** This page needs to be updated whenever the codebook is updated._
+1. _These organizing levels may change over time based on feedback from codebook developers and users._
