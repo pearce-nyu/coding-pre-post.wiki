@@ -24,7 +24,7 @@ The **Interfacing** sub-category is a Level-1 sub-category under **Technology**.
 | :---              | :---           | 
 | **`Interfacing`** | Descriptions about interface designs that enables interaction with the technology's features or functions, along with interaction qualities including usability qualities. | 
 
-**Interfacing** has three (3) **Level-2** sub-categories. These Level-2 sub-categories can be used to tag data. Their formal definitions are provided below. Examples excerpts are also provided for each Level-2 sub-category to illustrate statements that can be tagged by the sub-category: 
+**Interfacing** has three (3) **Level-2** sub-categories. These Level-2 sub-categories can be used to tag data. Their formal definitions are provided below. Example excerpts are also provided for each Level-2 sub-category to illustrate statements that can be tagged by these sub-categories. 
 
 
 ## Level-2: Interfacing-Modality
@@ -66,7 +66,7 @@ The **Data-Process** sub-category is a Level-1 sub-category under **Technology**
 | :---               | :---           | 
 | **`Data-Process`** | Descriptions about processes related to collection, storing, sharing, and securing data. | 
 
-**Data-Process** has four (4) **Level-2** sub-categories. These Level-2 sub-categories can be used to tag data. Their formal definitions are provided below. Examples excerpts are also provided for each Level-2 sub-category to illustrate statements that can be tagged by the sub-category: 
+**Data-Process** has four (4) **Level-2** sub-categories. These Level-2 sub-categories can be used to tag data. Their formal definitions are provided below. Example excerpts are also provided for each Level-2 sub-category to illustrate statements that can be tagged by these sub-categories. 
 
 
 ## Level-2: Data-Process-Collection
@@ -107,3 +107,75 @@ Example excerpts for **`Sharing`**:
 | Level-2 Category   | Description  |
 | :---               | :---         |
 | **`Unspecified`**  | Descriptions about data that are broad, general, or unspecified, not referring to specific instances of aspects about data. | 
+
+
+# Level-1: Data-Quality
+
+The **Data-Quality** sub-category is a Level-1 sub-category under **Technology**. Its formal definition is as follows: 
+
+| Level-1 Category   | Description    | 
+| :---               | :---           | 
+| **`Data-Quality`** | Descriptions about data qualities that assist in evaluating its usefulness and reliability. | 
+
+**Data-Quality** has five (5) **Level-2** sub-categories. These Level-2 sub-categories can be used to tag data. Their formal definitions are provided below. Example excerpts are also provided for each Level-2 sub-category to illustrate statements that can be tagged by these sub-categories. 
+
+
+## Level-2: Data-Quality-Access
+
+| Level-2 Category | Description  |
+| :---             | :---         |
+| **`Access`**     | Descriptions about data that emphasize being readily available when needed and being continuously trackable. | 
+
+Example excerpts for **`Access`**:
+* [s24-320e-1]: _"Healthcare providers benefit from real-time data access for informed decision-making"_
+* [s24-320e-26]: _"Easy and accessible way to check and monitor their heart health 24/7"_
+* [s24-320e-18]: _"Remote access to data for medical professionals"_
+
+
+## Level-2: Data-Quality-Comprehensiveness
+
+| Level-2 Category        | Description  |
+| :---                    | :---         |
+| **`Comprehensiveness`** | Descriptions about data that emphasize the extent to which data required for actions and operations to be carried out are available. | 
+
+Example excerpts for **`Comprehensiveness`**:
+* [s24-320e-26]: _"- More comprehensive history of heart health data for analysis"_
+* [s24-320e-29]: _"- allowing users to maintain a persistent record of their heart health data, shareable with medical professionals"_
+* [s24-320e-2]: _"For the latter, having data that ranges over some time can be helpful in their diagnosis and recommendations for the person."_ 
+
+
+## Level-2: Data-Quality-Accuracy
+
+| Level-2 Category | Description  |
+| :---             | :---         |
+| **`Accuracy`**   | Descriptions about data that emphasize how accurately it represents a targeted phenomena in the technology and its operations, including the degree it has errors, incorrect values, or outdated data. | 
+
+Example excerpts for **`Accuracy`**:
+* [s24-320e-18]: _"Consistent and accurate data"_
+* [s24-320e-17]: _"Inaccurate data can lead to false conclusions about a patients health"_
+* [s24-320e-26]: _"- Wasted time from potential false positives from device"_
+* [s24-320e-6]: _"If some undetected bugs cause incorrect readings, it could lead to misdiagnoses from health professionals"_
+
+
+## Level-2: Data-Quality-Consistency
+
+| Level-2 Category  | Description  |
+| :---              | :---         |
+| **`Consistency`** | Descriptions about data that emphasize the uniformness and consistency of data—e.g., types and representations—across datasets and systems; avoid discrepancies in data types and representations across multiple datasets and systems. | 
+
+Example excerpts for **`Consistency`**:
+* [s24-320e-18]: _"Consistent and accurate data"_
+* [s24-320e-19]: _"Pro: maintain consistent records of health data."_
+
+
+## Level-2: Data-Quality-Unspecified
+
+| Level-2 Category  | Description  |
+| :---              | :---         |
+| **`Unspecified`** | Descriptions about data that are broad, general, or unspecified, without referencing specific instances or qualities. | 
+
+Example excerpts for **`Unspecified`**:
+* [s24-320e-6]: _"Manipulated data could cause incorrect diagnoses from the doctors to the patient"_
+* [s24-320e-14]: _"Risks to data integrity from system vulnerabilities."_
+* [s24-320e-22]: _"The access allowed to the device also means that this data can be tampered with, giving reliability concerns."_
+
