@@ -1,0 +1,1 @@
+This page is for the training process for using the codebook
