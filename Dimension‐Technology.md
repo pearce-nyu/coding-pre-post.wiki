@@ -34,9 +34,9 @@ The **Interfacing** sub-category is a Level-1 sub-category under **Technology**.
 | **`Modality`**   | Descriptions about the methods or modes of interaction, including input/output or sensory mechanisms, between users and the technology. | 
 
 Example excerpts for **`Modality`**:
-* [s24-320e-2]: _"it is a foreign object being inserted into someone's body so there could be unforeseen complications associated with that depending on the person."_
-* [s24-320e-28]: _"They can conveniently access the data through their phones."_
-* [s24-320e-3]: _"Pros for users: Ability to monitor and control implant device wirelessly"_
+* > [s24-320e-2]: _"it is a foreign object being inserted into someone's body so there could be unforeseen complications associated with that depending on the person."_
+* > [s24-320e-28]: _"They can conveniently access the data through their phones."_
+* > [s24-320e-3]: _"Pros for users: Ability to monitor and control implant device wirelessly"_
 
 
 ## Level-2: Interfacing-Usability
@@ -46,9 +46,9 @@ Example excerpts for **`Modality`**:
 | **`Usability`**  | Descriptions about usability qualities related to the user experience with the technology, including but not limited to understanding the interface content, convenience of using, emotional responses, comfort, user-friendliness, and effective control. | 
 
 Example excerpts for **`Usability`**:
-* [s24-320e-1]: _"Patients gain enhanced monitoring and control of their heart health through a user-friendly smartphone app, improving early detection and management of heart conditions"_
-* [s24-320e-6]: _"Allows the patient to have a more comfortable experience of recording their heart health"_
-* [s24-320e-18]: _"The ease of use and ability to share data with doctors improve patient care."_
+* > [s24-320e-1]: _"Patients gain enhanced monitoring and control of their heart health through a user-friendly smartphone app, improving early detection and management of heart conditions"_
+* > [s24-320e-6]: _"Allows the patient to have a more comfortable experience of recording their heart health"_
+* > [s24-320e-18]: _"The ease of use and ability to share data with doctors improve patient care."_
 
 
 ## Level-2: Interfacing-Unspecified
@@ -76,8 +76,8 @@ The **Data-Process** sub-category is a Level-1 sub-category under **Technology**
 | **`Collection`** | Descriptions about data collection processes including determining what data to collect, identifying sources (e.g., who to collect data from), and deciding on methods of collection. | 
 
 Example excerpts for **`Collection`**:
-* [s24-320e-3]: _"Pros for medical professionals: Can advise patient using the data collected remotely"_
-* [s24-320e-15]: _"Medical professionals: The identified vulnerability raises concerns about the integrity and reliability of the heart health data collected and shared through Corazón's technology."_
+* > [s24-320e-3]: _"Pros for medical professionals: Can advise patient using the data collected remotely"_
+* > [s24-320e-15]: _"Medical professionals: The identified vulnerability raises concerns about the integrity and reliability of the heart health data collected and shared through Corazón's technology."_
 
 
 ## Level-2: Data-Process-Storage
@@ -87,8 +87,8 @@ Example excerpts for **`Collection`**:
 | **`Storage`**    | Descriptions about processes related to the selection of storage medium (e.g., local or cloud), storage and retrieval of data from storage, and data formats (e.g., structured or unstructured). | 
 
 Example excerpts for **`Storage`**:
-* [s24-320e-2]: _"The pros of this technology are the storage space for people who presumably have heart issues to have their data stored in an organized manner, and the ability to share that with medical professionals."_
-* [s24-320e-16]: _"The app also has secure storage feature, allowing users to maintain a record of their heart health data."_
+* > [s24-320e-2]: _"The pros of this technology are the storage space for people who presumably have heart issues to have their data stored in an organized manner, and the ability to share that with medical professionals."_
+* > [s24-320e-16]: _"The app also has secure storage feature, allowing users to maintain a record of their heart health data."_
 
 
 ## Level-2: Data-Process-Sharing
@@ -98,8 +98,8 @@ Example excerpts for **`Storage`**:
 | **`Sharing`**    | Descriptions about data-sharing processes, including decisions on intended recipients, ease of sharing, modalities, and platforms, as well as the network connectivity involved. This includes the wired and wireless connections required for data communication, information exchange over a network, and cross-technology/device data sharing. | 
 
 Example excerpts for **`Sharing`**:
-* [s24-320e-6]: _"Their data's fast and convenient shareability with medical professionals can be life-saving"_
-* [s24-320e-10]: _"A researcher has identified a crucial vulnerability in the wireless connectivity of the device."_
+* > [s24-320e-6]: _"Their data's fast and convenient shareability with medical professionals can be life-saving"_
+* > [s24-320e-10]: _"A researcher has identified a crucial vulnerability in the wireless connectivity of the device."_
 
 
 ## Level-2: Data-Process-Unspecified
@@ -127,9 +127,9 @@ The **Data-Quality** sub-category is a Level-1 sub-category under **Technology**
 | **`Access`**     | Descriptions about data that emphasize being readily available when needed and being continuously trackable. | 
 
 Example excerpts for **`Access`**:
-* [s24-320e-1]: _"Healthcare providers benefit from real-time data access for informed decision-making"_
-* [s24-320e-26]: _"Easy and accessible way to check and monitor their heart health 24/7"_
-* [s24-320e-18]: _"Remote access to data for medical professionals"_
+* > [s24-320e-1]: _"Healthcare providers benefit from real-time data access for informed decision-making"_
+* > [s24-320e-26]: _"Easy and accessible way to check and monitor their heart health 24/7"_
+* > [s24-320e-18]: _"Remote access to data for medical professionals"_
 
 
 ## Level-2: Data-Quality-Comprehensiveness
@@ -139,9 +139,9 @@ Example excerpts for **`Access`**:
 | **`Comprehensiveness`** | Descriptions about data that emphasize the extent to which data required for actions and operations to be carried out are available. | 
 
 Example excerpts for **`Comprehensiveness`**:
-* [s24-320e-26]: _"- More comprehensive history of heart health data for analysis"_
-* [s24-320e-29]: _"- allowing users to maintain a persistent record of their heart health data, shareable with medical professionals"_
-* [s24-320e-2]: _"For the latter, having data that ranges over some time can be helpful in their diagnosis and recommendations for the person."_ 
+* > [s24-320e-26]: _"- More comprehensive history of heart health data for analysis"_
+* > [s24-320e-29]: _"- allowing users to maintain a persistent record of their heart health data, shareable with medical professionals"_
+* > [s24-320e-2]: _"For the latter, having data that ranges over some time can be helpful in their diagnosis and recommendations for the person."_ 
 
 
 ## Level-2: Data-Quality-Accuracy
@@ -151,10 +151,10 @@ Example excerpts for **`Comprehensiveness`**:
 | **`Accuracy`**   | Descriptions about data that emphasize how accurately it represents a targeted phenomena in the technology and its operations, including the degree it has errors, incorrect values, or outdated data. | 
 
 Example excerpts for **`Accuracy`**:
-* [s24-320e-18]: _"Consistent and accurate data"_
-* [s24-320e-17]: _"Inaccurate data can lead to false conclusions about a patients health"_
-* [s24-320e-26]: _"- Wasted time from potential false positives from device"_
-* [s24-320e-6]: _"If some undetected bugs cause incorrect readings, it could lead to misdiagnoses from health professionals"_
+* > [s24-320e-18]: _"Consistent and accurate data"_
+* > [s24-320e-17]: _"Inaccurate data can lead to false conclusions about a patients health"_
+* > [s24-320e-26]: _"- Wasted time from potential false positives from device"_
+* > [s24-320e-6]: _"If some undetected bugs cause incorrect readings, it could lead to misdiagnoses from health professionals"_
 
 
 ## Level-2: Data-Quality-Consistency
@@ -164,8 +164,8 @@ Example excerpts for **`Accuracy`**:
 | **`Consistency`** | Descriptions about data that emphasize the uniformness and consistency of data—e.g., types and representations—across datasets and systems; avoid discrepancies in data types and representations across multiple datasets and systems. | 
 
 Example excerpts for **`Consistency`**:
-* [s24-320e-18]: _"Consistent and accurate data"_
-* [s24-320e-19]: _"Pro: maintain consistent records of health data."_
+* > [s24-320e-18]: _"Consistent and accurate data"_
+* > [s24-320e-19]: _"Pro: maintain consistent records of health data."_
 
 
 ## Level-2: Data-Quality-Unspecified
@@ -175,7 +175,106 @@ Example excerpts for **`Consistency`**:
 | **`Unspecified`** | Descriptions about data that are broad, general, or unspecified, without referencing specific instances or qualities. | 
 
 Example excerpts for **`Unspecified`**:
-* [s24-320e-6]: _"Manipulated data could cause incorrect diagnoses from the doctors to the patient"_
-* [s24-320e-14]: _"Risks to data integrity from system vulnerabilities."_
-* [s24-320e-22]: _"The access allowed to the device also means that this data can be tampered with, giving reliability concerns."_
+* > [s24-320e-6]: _"Manipulated data could cause incorrect diagnoses from the doctors to the patient"_
+* > [s24-320e-14]: _"Risks to data integrity from system vulnerabilities."_
+* > [s24-320e-22]: _"The access allowed to the device also means that this data can be tampered with, giving reliability concerns."_
 
+
+# Level-1: Resources
+
+The **Resources** sub-category is a Level-1 sub-category under **Technology**. Its formal definition is as follows: 
+
+| Level-1 Category | Description    | 
+| :---             | :---           | 
+| **`Resources`**  | Descriptions about the computational and/or natural resources that are associated with the development or use of the technology. | 
+
+**Resources** has three (3) **Level-2** sub-categories. These Level-2 sub-categories can be used to tag data. Their formal definitions are provided below. Example excerpts are also provided for each Level-2 sub-category to illustrate statements that can be tagged by these sub-categories. 
+
+
+## Level-2: Resources-Hardware
+
+| Level-2 Category | Description  |
+| :---             | :---         |
+| **`Hardware`**   | Descriptions about hardware resources that are needed to process and execute operations, including but not limited to data storages, server infrastructure, CPUs, input/output devices, etc. | 
+
+Example excerpts for **`Hardware`**:
+* > [s24-320e-2]: _"The pros of this technology are the storage space for people who presumably have heart issues to have their data stored in an organized manner, and the ability to share that with medical professionals."_
+
+
+## Level-2: Resources-Software
+
+| Level-2 Category | Description  |
+| :---             | :---         |
+| **`Software`**   | Descriptions about software resources that are needed to process and execute operations, including but not limited to SaaS, APIs, or other external software tools/resources. | 
+
+
+## Level-2: Resources-Natural-Resources
+
+| Level-2 Category        | Description  |
+| :---                    | :---         |
+| **`Natural-Resources`** | Descriptions about natural resources that are needed to process and execute operations, including but not limited to energy, minerals, water, and/or land resources. | 
+
+
+# Level-1: Security
+
+The **Security** sub-category is a Level-1 sub-category under **Technology**. Its formal definition is as follows: 
+
+| Level-1 Category | Description    | 
+| :---             | :---           | 
+| **`Security`**   | Descriptions about technical measures for protecting the technology from unauthorized access or manipulation. | 
+
+**Resources** has two (2) **Level-2** sub-categories. These Level-2 sub-categories can be used to tag data. Their formal definitions are provided below. Example excerpts are also provided for each Level-2 sub-category to illustrate statements that can be tagged by these sub-categories. 
+
+
+## Level-2: Security-Specified
+
+| Level-2 Category | Description  |
+| :---             | :---         |
+| **`Specified`**  | Descriptions about technology's security measures including but not limited to access control, encryption, anonymization, and backup/recovery for securing data (e.g., user or owner data), systems (e.g., physical and operational), or other assets from unauthorized access or manipulation. | 
+
+Example excerpts for **`Specified`**:
+* > [s24-320e-3]: _"Pros for users: Incorporated data encryption algorithms between phone and implant"_
+* > [s24-320e-14]: _"Convenience of wireless monitoring, secure data storage for easy access, and affordability for underserved communities."_
+* > [s24-320e-19]: _"Pro: security measures to maintain only short-range wireless contact"_
+* > [s24-320e-24]: _"There are security risks with the wireless connectivity which could allow commands to be manipulated and mislead a user."_
+
+
+## Level-2: Security-Unspecified
+
+| Level-2 Category  | Description  |
+| :---              | :---         |
+| **`Unspecified`** | Descriptions about security that are broad, general, or unspecified, not referring to specific instances of aspects about security. | 
+
+Example excerpts for **`Unspecified`**:
+* > [s24-320e-9]: _"Healthcare providers may lose confidence in the technology's dependability and security."_
+* > [s24-320e-12]: _"For all affected communities, the security breach is definitely a problem."_
+
+
+# Level-1: Bugs-General
+
+The **Bugs-General** sub-category is a Level-1 sub-category under **Technology**. Its formal definition is as follows: 
+
+| Level-1 Category   | Description    | 
+| :---               | :---           | 
+| **`Bugs-General`** | Descriptions about technology bugs that are broad, general, or unspecified, not referring to specific instances of bugs related to other technology aspects. | 
+
+**Bugs-General** has no **Level-2** sub-categories and can be used directly to tag data. The example excerpts below illustrate statements that can be tagged by this category. 
+
+Example excerpts for **`Bugs-General`**:
+* > [s24-320e-28]: _"Cons for the users: There is a bug in the security of the app/product, so their very personal data is vulnerable."_
+* > [s24-320e-3]: _"Cons for company: This vulnerability can lead to the loss of new and upcoming technology with many benefits"_
+* > [s24-320e-15]: _"Patients: No fall back options in case of security breach of the device or malfunction"_
+
+
+# Level-1: Documentation
+
+The **Documentation** sub-category is a Level-1 sub-category under **Technology**. Its formal definition is as follows: 
+
+| Level-1 Category    | Description    | 
+| :---                | :---           | 
+| **`Documentation`** | Descriptions of documentation about or related to the technology, including developer-level documentation (for developer use, e.g., infrastructure and data documentation) and/or user-level documentation (for user use, e.g., how to install and use a platform). | 
+
+**Documentation** has no **Level-2** sub-categories and can be used directly to tag data. The example excerpts below illustrate statements that can be tagged by this category. 
+
+Example excerpts for **`Documentation`**:
+* > [s24-320e-29]: _"- Furthermore, due to the market benefits they released the product too soon without having any specific documentation and reports."_
