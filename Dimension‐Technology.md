@@ -10,6 +10,10 @@ The **Technology** dimension is one of four (4) high-level dimensions of the pre
 
 The **Technology** dimension has seven (7) **Level-1** sub-categories: _Interfacing_, _Data-Process_, _Data-Quality_, _Resources_, _Security_, _Bugs-General_, and _Documentation_. Some of these sub-categories have lower sub-categories called **Level-2** sub-categories. The rest of this page describes all of the **Level-1** and **Level-2** sub-categories under the **Technology** dimension. 
 
+The following figure illustrates the hierarchy of the **Technology** dimension sub-categories. The full definitions and examples for the sub-categories are described in their respective subsections in this wiki. You may also use the wiki navigation on the right sidebar to jump to specific sections of sub-categories. 
+
+![Hierarchy of the Technology dimension sub-categories](https://github.com/pearce-nyu/coding-pre-post/blob/main/wiki-resources/overview-technology.png)
+
 
 # Coding Data Under the Technology Dimension
 
