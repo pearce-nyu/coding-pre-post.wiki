@@ -49,7 +49,7 @@ The **Country-National** sub-category is a Level-1 sub-category under **Impact-S
 
 | Level-1 Category  | Description    | 
 | :---              | :---           | 
-| **`Country- National`** | Impact scale is specifically described as affecting an entire country or at a national scale. | 
+| **`Country-National`** | Impact scale is specifically described as affecting an entire country or at a national scale. | 
 
 **Country-National** has no **Level-2** sub-categories. 
 
@@ -65,7 +65,7 @@ The **Global** sub-category is a Level-1 sub-category under **Impact-Scope**. It
 
 # Level-1: Unspecified
 
-The **Unspecified** sub-category is a Level-1 sub-category under **Impact-Scop**. Its formal definition is as follows: 
+The **Unspecified** sub-category is a Level-1 sub-category under **Impact-Scope**. Its formal definition is as follows: 
 
 | Level-1 Category  | Description    | 
 | :---              | :---           | 
