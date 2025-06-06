@@ -64,6 +64,7 @@ Example excerpts for **`Harm-Specified`**:
 * > [s24-320e-18]: "Patients: The identified security vulnerability could expose patients to risks of unauthorized access to their medical data or interference with their device operation, which can be life-threatening."
 * > [s24-320e-3]: "Cons for users: Could greatly harm or even lead to death of user if implant is shut off / stops working"
 
+
 ## Level-2: Health-Wellness-Harm-Unspecified
 
 | Level-2 Category   | Description  |
@@ -118,6 +119,7 @@ Example excerpts for **`Harm-Specified`**:
 * > [s24-320e-26]: "- Loss of money from loss of trusted customer base"
 * > [s24-320e-6]: "New technology comes with risks, so testing is required, which can be expensive for the company"
 
+
 ## Level-2: Economic-Financial-Harm-Unspecified
 
 | Level-2 Category   | Description  |
@@ -127,6 +129,7 @@ Example excerpts for **`Harm-Specified`**:
 Example excerpts for **`Harm-Unspecified`**:
 * > [s24-320e-26]: "- May not have the money to opt out of the device, as it would require sensitive extraction."
 * > [s24-320e-6]: "The company has to allocate workers to develop and test this product"
+
 
 # Level-1: Trust
 
@@ -174,6 +177,7 @@ Example excerpts for **`Harm-Specified`**:
 * > [s24-320e-22]: "The cons for the company are if it doesn't function properly, in which case there might be severe legal and media repercussions when considering the product deals with very important things."
 * Also, mentions of accountability
 
+
 ## Level-2: Trust-Harm-Unspecified
 
 | Level-2 Category   | Description  |
@@ -183,6 +187,7 @@ Example excerpts for **`Harm-Specified`**:
 Example excerpts for **`Harm-Unspecified`**:
 * > [s24-320e-3]: "Cons for company: Lawsuits"
 * > [s24-320e-14]: "Possible erosion of trust with patients."
+
 
 # Level-1: Privacy
 
@@ -226,6 +231,7 @@ Example excerpts for **`Harm-Specified`**:
 * > [s24-320e-2]: "Additionally, there is always a risk of having a security breach exposing the patients' sensitive data to others."
 * > [s24-320e-18]: "Patients: The identified security vulnerability could expose patients to risks of unauthorized access to their medical data or interference with their device operation, which can be life-threatening."
 
+
 ## Level-2: Privacy-Harm-Unspecified
 
 | Level-2 Category   | Description  |
@@ -235,6 +241,7 @@ Example excerpts for **`Harm-Specified`**:
 Example excerpts for **`Harm-Unspecified`**:
 * > [s24-320e-29]: "1) raising concerns of security and confidentiality."
 * > [s24-320e-1]: "Patients may experience privacy concerns and anxiety over the security of their health data."
+
 
 # Level-1: Accessibility-Inclusion
 
@@ -256,6 +263,7 @@ The **Accessibility-Inclusion** sub-category is a Level-1 sub-category under **I
 Example excerpts for **`Benefit`**:
 * > [s24-320e-23]: "These pros allow advanced healthcare technology to be accessible to a wider demographic."
 * > [s24-320e-14]: "Ability to extend reach to underserved communities, fostering social impact and community engagement."
+
 
 ## Level-2: Accessibilty-Inclusion-Harm
 
@@ -293,6 +301,7 @@ Example excerpts for **`Benefit`**:
 | Level-2 Category | Description  |
 | :---             | :---         |
 | **`Harm`**  | Descriptions about harms related to providing incomplete, confusing, or insufficient information to different communities and stakeholders about how the technology operates, handles data, or potentially impacts people. | 
+
 
 # Level-1: Process
 
