@@ -51,7 +51,7 @@ The **Country-National** sub-category is a Level-1 sub-category under **Impact-S
 | :---              | :---           | 
 | **`Country- National`** | Impact scale is specifically described as affecting an entire country or at a national scale. | 
 
-**Country-National ** has no **Level-2** sub-categories. 
+**Country-National** has no **Level-2** sub-categories. 
 
 # Level-1: Global
 
