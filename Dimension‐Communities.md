@@ -149,6 +149,6 @@ The **None** sub-category is a Level-1 sub-category under **Community**. Its for
 
 | Level-1 Category  | Description    | 
 | :---              | :---           | 
-| **`None`** | No descriptions or mentions of communities, entities, or individuals.. | 
+| **`None`** | No descriptions or mentions of communities, entities, or individuals. | 
 
 **None** has no **Level-2** sub-categories. 
