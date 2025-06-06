@@ -143,7 +143,7 @@ Example excerpts for **`Unspecified`**:
 * > [s24-320e-9]: "Corazón provides an innovative product that aligns with their mission, establishes a reputation for security commitment, and has market growth potential."
 * > [s24-320e-7]: "The manufacturer can become aware of vulnerabilities more quickly and act to resolve them"
 
-# Level-1:None
+# Level-1: None
 
 The **None** sub-category is a Level-1 sub-category under **Community**. Its formal definition is as follows: 
 
