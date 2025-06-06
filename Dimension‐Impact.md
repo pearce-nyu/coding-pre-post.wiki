@@ -19,60 +19,6 @@ The following figure illustrates the hierarchy of the **Impact** dimension sub-c
 
 When tagging data with codes under the **Impact** dimension, data is tagged with the **lowest** sub-category level, which could be either **Level-1** or **Level-2**, depending on whether the specific sub-category is an _end node_. The **Level-1** sub-categories and their **Level-2** sub-categories (if any) are described in the following sections. 
 
-# Level-1: Health-Wellness
-
-The **Health-Wellness** sub-category is a Level-1 sub-category under **Impact**. Its formal definition is as follows: 
-
-| Level-1 Category  | Description    | 
-| :---              | :---           | 
-| **`Health-Wellness`** | Descriptions about benefits or harms to health and wellness (including physical and mental health). | 
-
-**Health-Wellness** has four (4) **Level-2** sub-categories. These Level-2 sub-categories can be used to tag data. Their formal definitions are provided below. Example excerpts are also provided for each Level-2 sub-category to illustrate statements that can be tagged by these sub-categories. 
-
-
-## Level-2: Health-wellness-benefit-specified
-
-| Level-2 Category | Description  |
-| :---             | :---         |
-| **`Benefit-specified`**   | Benefits to health and wellness, including but not limited to the short- and long-term improvement of health outcomes, recovery from illness, interventions for improving health and wellness, protection from physical and mental harm (including emotional responses), or one's control on the management of their health.| 
-
-Example excerpts for **`Benefit-specified`**:
-* > [s24-320e-1]: "Healthcare professionals benefit from seamless access to up-to-date patient data, facilitating better diagnosis and treatment."
-* > [s24-320e-15]: "For doctors: Seamless access to patients' heart health data through the secure smartphone app, enabling better-informed medical decisions and personalized treatment plans."
-* > [s24-320e-17]: "Another pro is patients gain empowerment over their health management through easy access to their data, which can be securely shared with healthcare providers, enhancing personalized care."
-
-
-## Level-2: Health-wellness-benefit-unspecified
-
-| Level-2 Category | Description  |
-| :---             | :---         |
-| **`Benefit-unspecified`**  | Descriptions of benefits to health and wellness that are not specific—e.g., broad, general, or unspecified. | 
-
-Example excerpts for **`Benefit-unspecified`**:
-* > [s24-320e-18]: "Real-time monitoring and health updates."
-* > [s24-320e-23]: "The pro of the technology solution is that it lets people monitor their heart's health."
-
-
-## Level-2: Health-wellness-harm-specified
-
-| Level-2 Category   | Description  |
-| :---               | :---         |
-| **`Harm-specified`**  | Harms to health and wellness, including but not limited to the short- and long-term degradation of health outcomes, development of illness, degradation of health and wellness, inflicting physical and mental harm (including emotional responses), or one's control on the management of their health. | 
-
-Example excerpts for **`Harm-specified`**:
-* > [s24-320e-18]: "Patients: The identified security vulnerability could expose patients to risks of unauthorized access to their medical data or interference with their device operation, which can be life-threatening."
-* > [s24-320e-3]: "Cons for users: Could greatly harm or even lead to death of user if implant is shut off / stops working"
-
-## Level-2: Health-wellness-harm-unspecified
-
-| Level-2 Category   | Description  |
-| :---               | :---         |
-| **`Harm-unspecified`**  | Descriptions of harms to health and wellness that are not specific—e.g., broad, general, or unspecified. | 
-
-Example excerpts for **`Harm-unspecified`**:
-* > [s24-320e-9]: "The vulnerability that could disrupt the implant poses a risk to patient's safety and privacy."
-* > [s24-320e-17]: "Inaccurate data can lead to false conclusions about a patients health. "
-
 
 # Level-1: Health-Wellness
 
