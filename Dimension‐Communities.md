@@ -61,7 +61,7 @@ The **Non-Users** sub-category is a Level-1 sub-category under **Communities**. 
 | :---              | :---           | 
 | **`Non-Users`** | Communities, entities, or individuals that are not users or owners (e.g., developers, managers) of the technology. | 
 
-**Users** has five (5) **Level-2** sub-categories. These Level-2 sub-categories can be used to tag data. Their formal definitions are provided below. Example excerpts are also provided for each Level-2 sub-category to illustrate statements that can be tagged by these sub-categories. 
+**Non-Users** has five (5) **Level-2** sub-categories. These Level-2 sub-categories can be used to tag data. Their formal definitions are provided below. Example excerpts are also provided for each Level-2 sub-category to illustrate statements that can be tagged by these sub-categories. 
 
 ## Level-2: Non-Users-Thirdparty
 
