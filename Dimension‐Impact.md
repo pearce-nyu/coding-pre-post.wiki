@@ -148,7 +148,7 @@ The **Trust** sub-category is a Level-1 sub-category under **Impact**. Its forma
 Example excerpts for **`Benefit-Specified`**:
 * > [s24-320e-28]: "Their device's pros are the money they made from it, the good publicity from it working as designed, the good publicity from the charity, and the good publicity for coming up with the idea."
 * > [s24-320e-9]: "Corazón provides an innovative product that aligns with their mission, establishes a reputation for security commitment, and has market growth potential."
-* Mentions of Accountability
+* Also, mentions of Accountability
 
 
 ## Level-2: Trust-Benefit-Unspecified
@@ -172,7 +172,7 @@ Example excerpts for **`Harm-Specified`**:
 * > [s24-320e-18]: "Security vulnerabilities may lead to reputational damage, financial losses, and legal challenges for the company"
 * > [s24-320e-9]: "The potential security concern may lead to hesitation or reluctance in adopting this technology."
 * > [s24-320e-22]: "The cons for the company are if it doesn't function properly, in which case there might be severe legal and media repercussions when considering the product deals with very important things."
-* Also mentions of accountability
+* Also, mentions of accountability
 
 ## Level-2: Trust-Harm-Unspecified
 
@@ -236,6 +236,37 @@ Example excerpts for **`Harm-Unspecified`**:
 * > [s24-320e-29]: "1) raising concerns of security and confidentiality."
 * > [s24-320e-1]: "Patients may experience privacy concerns and anxiety over the security of their health data."
 
+# Level-1: Accessibility-Inclusion
+
+The **Accessibility-Inclusion** sub-category is a Level-1 sub-category under **Impact**. Its formal definition is as follows: 
+
+| Level-1 Category  | Description    | 
+| :---              | :---           | 
+| **`Accessibility-Inclusion`** | Descriptions about benefits or harms to accessibility to or use of technology and designs of technologies that include/exclude groups/communities. | 
+
+**Accessibility-Inclusion** has two (2) **Level-2** sub-categories. These Level-2 sub-categories can be used to tag data. Their formal definitions are provided below. Example excerpts are also provided for each Level-2 sub-category to illustrate statements that can be tagged by these sub-categories. 
+
+
+## Level-2: Accessibility-Inclusion-Benefit
+
+| Level-2 Category | Description  |
+| :---             | :---         |
+| **`Benefit`**   | Descriptions related to broadening the use or access to the technology by individuals or communities—including individuals with disabilities and other marginalized/minoritized groups/communities.| 
+
+Example excerpts for **`Benefit`**:
+* > [s24-320e-23]: "These pros allow advanced healthcare technology to be accessible to a wider demographic."
+* > [s24-320e-14]: "Ability to extend reach to underserved communities, fostering social impact and community engagement."
+
+## Level-2: Accessibilty-Inclusion-Harm
+
+| Level-2 Category | Description  |
+| :---             | :---         |
+| **`Harm`**  | Descriptions related to impeding the use or access to the technology by individuals or communities—including individuals with disabilities and other marginalized/minoritized groups/communities. | 
+
+Example excerpts for **`Harm`**:
+* > [s24-320e-13]: "A trivial observation is that competing medical devices may be forced out of business (due to the swift increase in market share for Corazon), leaving the patients dependent on those technologies out of a solution, who for whatever reason cannot access Corazon's technology."
+
+
 # Level-1: Transparency
 
 The **Transparency** sub-category is a Level-1 sub-category under **Impact**. Its formal definition is as follows: 
@@ -290,7 +321,7 @@ Example excerpts for **`Benefit`**:
 
 | Level-2 Category | Description  |
 | :---             | :---         |
-| **`Harm`**  | Descriptions about harms related to providing incomplete, confusing, or insufficient information to different communities and stakeholders about how the technology operates, handles data, or potentially impacts people. | 
+| **`Harm`**  | Harms to processes, including disruptions in timeliness, procedures (e.g., how tasks are performed, communication across parties), and reliance on technology. | 
 
 Example excerpts for **`Harm`**:
 * > [s24-320e-14]: "Potential over-reliance on technology for monitoring."
