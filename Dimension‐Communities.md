@@ -164,3 +164,7 @@ The **None** sub-category is a Level-1 sub-category under **Communities**. Its f
 | **`None`** | No descriptions or mentions of communities, entities, or individuals. | 
 
 **None** has no **Level-2** sub-categories and can be used directly to tag data.
+
+# Notes
+1. _**For codebook developers:** This page needs to be updated whenever the codebook is updated._
+1. _These organizing levels may change over time based on feedback from codebook developers and users._
