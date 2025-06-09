@@ -78,6 +78,11 @@ The **Unspecified** sub-category is a Level-1 sub-category under **Impact-Scope*
 
 **Unspecified** has no **Level-2** sub-categories and can be used directly to tag data. The example excerpts below illustrate statements that can be tagged by this category. 
 
+Example excerpts for **`Unspecified`**:
 * > [s24-320e-14]: "Ability to extend reach to underserved communities, fostering social impact and community engagement."
 * > [s24-320e-18]: "Collaboration with charitable organizations increases access to advanced healthcare technologies"
+
+# Notes
+1. _**For codebook developers:** This page needs to be updated whenever the codebook is updated._
+1. _These organizing levels may change over time based on feedback from codebook developers and users._
 
