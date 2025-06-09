@@ -336,7 +336,9 @@ Example excerpts for **`Harm`**:
 * > [s24-320e-14]: "Potential over-reliance on technology for monitoring."
 * > [s24-320e-9]: "For healthcare providers, this could lead to trust issues and increased workload to cross-check data."
 
-
+# Notes
+1. _**For codebook developers:** This page needs to be updated whenever the codebook is updated._
+1. _These organizing levels may change over time based on feedback from codebook developers and users._
 
 
 
