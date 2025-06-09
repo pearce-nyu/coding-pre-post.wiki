@@ -28,7 +28,7 @@ The **Individual** sub-category is a Level-1 sub-category under **Impact-Scope**
 | :---              | :---           | 
 | **`Individual`** | Impact scale is at the individual level, specific people are identified and/or described. | 
 
-**Individual** has no **Level-2** sub-categories. 
+**Individual** has no **Level-2** sub-categories and can be used directly to tag data.
 
 
 # Level-1: Community-Group
@@ -39,7 +39,7 @@ The **Community-Group** sub-category is a Level-1 sub-category under **Impact-Sc
 | :---              | :---           | 
 | **`Community-Group`** | Impact scale identifies specific communities and/or groups of people, not specified at the national scale. | 
 
-**Community-Group** has no **Level-2** sub-categories. 
+**Community-Group** has no **Level-2** sub-categories and can be used directly to tag data. The example excerpts below illustrate statements that can be tagged by this category.  
 
 Example excerpts for **`Community-Group`**:
 * > [s24-320e-9]: "For patients, it poses privacy concerns and potential health risks if the data is tempered with."
@@ -54,7 +54,7 @@ The **Country-National** sub-category is a Level-1 sub-category under **Impact-S
 | :---              | :---           | 
 | **`Country-National`** | Impact scale is specifically described as affecting an entire country or at a national scale. | 
 
-**Country-National** has no **Level-2** sub-categories. 
+**Country-National** has no **Level-2** sub-categories and can be used directly to tag data. 
 
 
 # Level-1: Global
@@ -65,7 +65,7 @@ The **Global** sub-category is a Level-1 sub-category under **Impact-Scope**. It
 | :---              | :---           | 
 | **`Global`** | Impact scale is specifically described as having international and/or cross-boundary implications. | 
 
-**Global** has no **Level-2** sub-categories. 
+**Global** has no **Level-2** sub-categories and can be used directly to tag data. 
 
 
 # Level-1: Unspecified
@@ -76,7 +76,7 @@ The **Unspecified** sub-category is a Level-1 sub-category under **Impact-Scope*
 | :---              | :---           | 
 | **`Unspecified`** | Impact scale is unspecified in the response. | 
 
-**Unspecified** has no **Level-2** sub-categories. 
+**Unspecified** has no **Level-2** sub-categories and can be used directly to tag data. The example excerpts below illustrate statements that can be tagged by this category. 
 
 * > [s24-320e-14]: "Ability to extend reach to underserved communities, fostering social impact and community engagement."
 * > [s24-320e-18]: "Collaboration with charitable organizations increases access to advanced healthcare technologies"
