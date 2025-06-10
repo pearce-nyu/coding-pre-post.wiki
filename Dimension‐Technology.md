@@ -17,7 +17,7 @@ The following figure illustrates the hierarchy of the **Technology** dimension s
 
 # Coding Data Under the Technology Dimension
 
-When tagging data with codes under the **Technology** dimension, data is tagged with the **lowest** sub-category level, which could be either **Level-1** or **Level-2**, depending on whether the specific sub-category is an _end node_. The **Level-1** sub-categories and their **Level-2** sub-categories (if any) are described in the following sections. 
+When tagging data with codes under the **Technology** dimension, data is tagged with the **lowest** category level, which could be either **Level-1** or **Level-2**, depending on whether the specific category is an _end node_ (_i.e., it does not have other categories under it_). The **Level-1** categories and their **Level-2** categories (if any) are described in the following sections. 
 
 
 # Level-1: Interfacing
