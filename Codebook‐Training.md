@@ -4,7 +4,7 @@ This page is for the training process for using the codebook to tag student resp
 
 Prior to tagging student responses with codes from the codebook, coders should complete the following preparatory steps:
 
-1. **Thoroughly read the entire codebook**—read through the dimensions, level-1 sub-categories, level-2 sub-categories, their descriptions, and example excerpts. The example excerpts illustrate sample data that are tagged with specific codes.
+1. **Thoroughly read the entire codebook**—read through all the codes—i.e., Dimensions, Level-1 categories, Level-2 categories—their descriptions, and example excerpts. The example excerpts illustrate sample data that are tagged with specific codes.
 2. **Read the newspaper article** that students responded to, in order to understand the context of their answers.
 3. When selecting codes to tag the excerpts, read through descriptions of the code you want to tag the excerpt with. Additionally, remember to be aware of the code’s context—i.e., the higher-level categories that the specific code belongs to (whether that’s a Level-1 category or a Dimension). The higher-level categories have descriptions that could add context to the code(s) you are considering. **DO NOT** rely solely on the code labels.
 4. Excerpts may be tagged with multiple codes. The codes are not mutually exclusive—the responses may reflect ideas that speak to multiple codes under the same category. For example, an excerpt may be tagged with “Modality” and “Usability” if the excerpt speaks about both (Modality and Usability are both Level-2 codes under the Interfacing Level-1 category).
