@@ -2,9 +2,9 @@ This page is for the training process for using the codebook to code student res
 
 # Coding Guideline
 
-Before coding student responses, coders should complete the following preparations:
+Prior to tagging student responses with codes from the codebook, coders should complete the following preparatory steps:
 
-1. **Thoroughly read and understand the entire codebook**—including the dimensions, level-1 sub-categories, level-2 sub-categories, their descriptions, and example excerpts.
+1. **Thoroughly read the entire codebook**—read through the dimensions, level-1 sub-categories, level-2 sub-categories, their descriptions, and example excerpts. The example excerpts illustrate sample data that are tagged with specific codes.
 2. **Read the newspaper article** that students responded to, in order to understand the context of their answers.
 3. When coding each excerpt, review the codebook from the highest level (dimensions) to the lowest (level-2 sub-categories).
 **DO NOT** rely solely on the labels or descriptions of the lowest-level categories—some important details are often explained at higher levels.
