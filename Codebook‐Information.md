@@ -3,11 +3,11 @@ This page describes the current state of the pre-/post-test codebook and how to 
 # Overview
 The codebook is organized by _categories_, each with their respective levels of _sub-categories_. These categories are used to tag student responses to the pre-/post-test questions. Currently, the **level of analysis** for tagging student responses is at the **sentence/phrase** level — in other words, student responses are split by sentence and each sentence is tagged with the appropriate category(ies) (_Note: A sentence can be tagged with multiple categories_). 
 
-The following section lists and describes the highest-level codebook categories called **dimensions**. Each dimension navigates to a dedicated page that further describes the selected dimension, its sub-categories (_e.g., Code levels 1 and/or 2_), and guidance on how to determine which categories to tag student responses with. 
+The following section lists and describes the highest-level codebook categories called **Dimensions**. Each Dimension navigates to a dedicated page that further describes the selected dimension, its sub-categories (_e.g., Code levels 1 and/or 2_), and guidance on how to determine which categories to tag student responses with. 
 
 
 # Dimensions
-The highest organizing level of the codebook are the **dimensions**. The codebook is currently composed of four (4) dimensions. Click on each of the dimensions below to read about the sub-categories within each dimension and how to use the sub-categories to tag student responses. 
+The highest organizing level of the codebook are the **Dimensions**. The codebook is currently composed of four (4) dimensions. Click on each of the dimensions below to read about the categories within each dimension and how to use the categories to tag student responses. 
 
 | Dimension      | Description    | 
 | :---           | :---           | 
