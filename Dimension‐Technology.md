@@ -1,4 +1,4 @@
-This page describes the **Technology** dimension of the codebook, its sub-categories, and how to tag students' pre-/post-test responses with codes from the Technology dimension. 
+This page describes the **Technology** dimension of the codebook, its categories, and how to tag students' pre-/post-test responses with codes from the Technology dimension. 
 
 # Overview
 
@@ -8,7 +8,7 @@ The **Technology** dimension is one of four (4) high-level dimensions of the pre
 | :---             | :---           | 
 | **`Technology`** | Descriptions pertaining to the technology or its components that describe key elements—such as how they are developed, structured, or how they enable the technology's operations. | 
 
-The **Technology** dimension has seven (7) **Level-1** sub-categories: _Interfacing_, _Data-Process_, _Data-Quality_, _Resources_, _Security_, _Bugs-General_, and _Documentation_. Some of these sub-categories have lower sub-categories called **Level-2** sub-categories. The rest of this page describes all of the **Level-1** and **Level-2** sub-categories under the **Technology** dimension. 
+The **Technology** dimension has seven (7) **Level-1** categories: _Interfacing_, _Data-Process_, _Data-Quality_, _Resources_, _Security_, _Bugs-General_, and _Documentation_. Some of these categories have lower categories called **Level-2** categories. The rest of this page describes all of the **Level-1** and **Level-2** __categories under the **Technology** dimension. 
 
 The following figure illustrates the hierarchy of the **Technology** dimension sub-categories. The full definitions and examples for the sub-categories are described in their respective subsections in this wiki. You may also use the wiki navigation on the right sidebar to jump to specific sections of sub-categories. 
 
