@@ -22,13 +22,13 @@ When tagging data with codes under the **Technology** dimension, data is tagged 
 
 # Level-1: Interfacing
 
-The **Interfacing** sub-category is a Level-1 sub-category under **Technology**. Its formal definition is as follows: 
+The **Interfacing** category is a Level-1 category under **Technology**. Its formal definition is as follows: 
 
 | Level-1 Category  | Description    | 
 | :---              | :---           | 
 | **`Interfacing`** | Descriptions about interface designs that enables interaction with the technology's features or functions, along with interaction qualities including usability qualities. | 
 
-**Interfacing** has three (3) **Level-2** categories. These Level-2 categories can be used to tag data. Their formal definitions are provided below. Example excerpts are also provided for each Level-2 sub-category to illustrate statements that can be tagged by these categories. 
+**Interfacing** has three (3) **Level-2** categories. These Level-2 categories can be used to tag data. Their formal definitions are provided below. Example excerpts are also provided for each Level-2 category to illustrate statements that can be tagged by these categories. 
 
 
 ## Level-2: Interfacing-Modality
@@ -64,13 +64,13 @@ Example excerpts for **`Usability`**:
 
 # Level-1: Data-Process
 
-The **Data-Process** sub-category is a Level-1 sub-category under **Technology**. Its formal definition is as follows: 
+The **Data-Process** category is a Level-1 category under **Technology**. Its formal definition is as follows: 
 
 | Level-1 Category   | Description    | 
 | :---               | :---           | 
 | **`Data-Process`** | Descriptions about processes related to collection, storing, sharing, and securing data. | 
 
-**Data-Process** has four (4) **Level-2** categories. These Level-2 categories can be used to tag data. Their formal definitions are provided below. Example excerpts are also provided for each Level-2 sub-category to illustrate statements that can be tagged by these categories. 
+**Data-Process** has four (4) **Level-2** categories. These Level-2 categories can be used to tag data. Their formal definitions are provided below. Example excerpts are also provided for each Level-2 category to illustrate statements that can be tagged by these categories. 
 
 
 ## Level-2: Data-Process-Collection
@@ -115,13 +115,13 @@ Example excerpts for **`Sharing`**:
 
 # Level-1: Data-Quality
 
-The **Data-Quality** sub-category is a Level-1 sub-category under **Technology**. Its formal definition is as follows: 
+The **Data-Quality** category is a Level-1 category under **Technology**. Its formal definition is as follows: 
 
 | Level-1 Category   | Description    | 
 | :---               | :---           | 
 | **`Data-Quality`** | Descriptions about data qualities that assist in evaluating its usefulness and reliability. | 
 
-**Data-Quality** has five (5) **Level-2** categories. These Level-2 categories can be used to tag data. Their formal definitions are provided below. Example excerpts are also provided for each Level-2 sub-category to illustrate statements that can be tagged by these categories. 
+**Data-Quality** has five (5) **Level-2** categories. These Level-2 categories can be used to tag data. Their formal definitions are provided below. Example excerpts are also provided for each Level-2 category to illustrate statements that can be tagged by these categories. 
 
 
 ## Level-2: Data-Quality-Access
@@ -186,13 +186,13 @@ Example excerpts for **`Unspecified`**:
 
 # Level-1: Resources
 
-The **Resources** sub-category is a Level-1 sub-category under **Technology**. Its formal definition is as follows: 
+The **Resources** category is a Level-1 category under **Technology**. Its formal definition is as follows: 
 
 | Level-1 Category | Description    | 
 | :---             | :---           | 
 | **`Resources`**  | Descriptions about the computational and/or natural resources that are associated with the development or use of the technology. | 
 
-**Resources** has three (3) **Level-2** categories. These Level-2 categories can be used to tag data. Their formal definitions are provided below. Example excerpts are also provided for each Level-2 sub-category to illustrate statements that can be tagged by these categories. 
+**Resources** has three (3) **Level-2** categories. These Level-2 categories can be used to tag data. Their formal definitions are provided below. Example excerpts are also provided for each Level-2 category to illustrate statements that can be tagged by these categories. 
 
 
 ## Level-2: Resources-Hardware
@@ -221,13 +221,13 @@ Example excerpts for **`Hardware`**:
 
 # Level-1: Security
 
-The **Security** sub-category is a Level-1 sub-category under **Technology**. Its formal definition is as follows: 
+The **Security** category is a Level-1 category under **Technology**. Its formal definition is as follows: 
 
 | Level-1 Category | Description    | 
 | :---             | :---           | 
 | **`Security`**   | Descriptions about technical measures for protecting the technology from unauthorized access or manipulation. | 
 
-**Resources** has two (2) **Level-2** categories. These Level-2 categories can be used to tag data. Their formal definitions are provided below. Example excerpts are also provided for each Level-2 sub-category to illustrate statements that can be tagged by these categories. 
+**Resources** has two (2) **Level-2** categories. These Level-2 categories can be used to tag data. Their formal definitions are provided below. Example excerpts are also provided for each Level-2 category to illustrate statements that can be tagged by these categories. 
 
 
 ## Level-2: Security-Specified
@@ -256,7 +256,7 @@ Example excerpts for **`Unspecified`**:
 
 # Level-1: Bugs-General
 
-The **Bugs-General** sub-category is a Level-1 sub-category under **Technology**. Its formal definition is as follows: 
+The **Bugs-General** category is a Level-1 category under **Technology**. Its formal definition is as follows: 
 
 | Level-1 Category   | Description    | 
 | :---               | :---           | 
@@ -272,7 +272,7 @@ Example excerpts for **`Bugs-General`**:
 
 # Level-1: Documentation
 
-The **Documentation** sub-category is a Level-1 sub-category under **Technology**. Its formal definition is as follows: 
+The **Documentation** category is a Level-1 category under **Technology**. Its formal definition is as follows: 
 
 | Level-1 Category    | Description    | 
 | :---                | :---           | 
@@ -287,3 +287,4 @@ Example excerpts for **`Documentation`**:
 # Notes
 1. _**For codebook developers:** This page needs to be updated whenever the codebook is updated._
 1. _These organizing levels may change over time based on feedback from codebook developers and users._
+
