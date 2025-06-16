@@ -1,4 +1,4 @@
-This page describes the **Communities** dimension of the codebook, its sub-categories, and how to tag students' pre-/post-test responses with codes from the Communities dimension. 
+This page describes the **Communities** dimension of the codebook, its categories, and how to tag students' pre-/post-test responses with codes from the Communities dimension. 
 
 # Overview
 
@@ -8,16 +8,16 @@ The **Communities** dimension is one of four (4) high-level dimensions of the pr
 | :---              | :---           | 
 | **`Communities`** | Descriptions about communities, entities, or individuals that may be directly or indirectly impacted by, or create an impact through, the use or development of a technology. | 
 
-The **Communities** dimension has four (4) **Level-1** sub-categories: _Users_, _Non-Users_, _Owners_, and _None_. Some of these sub-categories have lower sub-categories called **Level-2** sub-categories. The rest of this page describes all of the **Level-1** and **Level-2** sub-categories under the **Communities** dimension. 
+The **Communities** dimension has four (4) **Level-1** categories: _Users_, _Non-Users_, _Owners_, and _None_. Some of these categories have lower categories called **Level-2** categories. The rest of this page describes all of the **Level-1** and **Level-2** categories under the **Communities** dimension. 
 
-The following figure illustrates the hierarchy of the **Communities** dimension sub-categories. The full definitions and examples for the sub-categories are described in their respective subsections in this wiki. You may also use the wiki navigation on the right sidebar to jump to specific sections of sub-categories. 
+The following figure illustrates the hierarchy of the **Communities** dimension categories. The full definitions and examples for the categories are described in their respective subsections in this wiki. You may also use the wiki navigation on the right sidebar to jump to specific sections of categories. 
 
-![Hierarchy of the Communities dimension sub-categories](https://github.com/pearce-nyu/coding-pre-post/blob/main/wiki-resources/overview-communities.png)
+![Hierarchy of the Communities dimension categories](https://github.com/pearce-nyu/coding-pre-post/blob/main/wiki-resources/overview-communities.png)
 
 
 # Coding Data Under the Communities Dimension
 
-When tagging data with codes under the **Communities** dimension, data is tagged with the **lowest** sub-category level, which could be either **Level-1** or **Level-2**, depending on whether the specific sub-category is an _end node_. The **Level-1** sub-categories and their **Level-2** sub-categories (if any) are described in the following sections. 
+When tagging data with codes under the **Communities** dimension, data is tagged with the **lowest** sub-category level, which could be either **Level-1** or **Level-2**, depending on whether the specific sub-category is an _end node_. The **Level-1** categories and their **Level-2** categories (if any) are described in the following sections. 
 
 
 # Level-1: Users
@@ -28,7 +28,7 @@ The **Users** sub-category is a Level-1 sub-category under **Communities**. Its 
 | :---              | :---           | 
 | **`Users`** | Communities, entities, or individuals that are directly involved in the use of the technology. | 
 
-**Users** has two (2) **Level-2** sub-categories. These Level-2 sub-categories can be used to tag data. Their formal definitions are provided below. Example excerpts are also provided for each Level-2 sub-category to illustrate statements that can be tagged by these sub-categories. 
+**Users** has two (2) **Level-2** categories. These Level-2 categories can be used to tag data. Their formal definitions are provided below. Example excerpts are also provided for each Level-2 sub-category to illustrate statements that can be tagged by these categories. 
 
 
 ## Level-2: Users-Specified
@@ -64,7 +64,7 @@ The **Non-Users** sub-category is a Level-1 sub-category under **Communities**. 
 | :---              | :---           | 
 | **`Non-Users`** | Communities, entities, or individuals that are not users or owners (e.g., developers, managers) of the technology. | 
 
-**Non-Users** has five (5) **Level-2** sub-categories. These Level-2 sub-categories can be used to tag data. Their formal definitions are provided below. Example excerpts are also provided for each Level-2 sub-category to illustrate statements that can be tagged by these sub-categories. 
+**Non-Users** has five (5) **Level-2** categories. These Level-2 categories can be used to tag data. Their formal definitions are provided below. Example excerpts are also provided for each Level-2 sub-category to illustrate statements that can be tagged by these categories. 
 
 
 ## Level-2: Non-Users-Thirdparty
@@ -128,7 +128,7 @@ The **Owners** sub-category is a Level-1 sub-category under **Communities**. Its
 | :---              | :---           | 
 | **`Owners`** | Communities, entities, or individuals that are directly involved in the ownership, development, or release of the technology. | 
 
-**Owners** has two (2) **Level-2** sub-categories. These Level-2 sub-categories can be used to tag data. Their formal definitions are provided below. Example excerpts are also provided for each Level-2 sub-category to illustrate statements that can be tagged by these sub-categories. 
+**Owners** has two (2) **Level-2** categories. These Level-2 categories can be used to tag data. Their formal definitions are provided below. Example excerpts are also provided for each Level-2 sub-category to illustrate statements that can be tagged by these categories. 
 
 
 ## Level-2: Owners-Specified
@@ -163,7 +163,7 @@ The **None** sub-category is a Level-1 sub-category under **Communities**. Its f
 | :---              | :---           | 
 | **`None`** | No descriptions or mentions of communities, entities, or individuals. | 
 
-**None** has no **Level-2** sub-categories and can be used directly to tag data.
+**None** has no **Level-2** categories and can be used directly to tag data.
 
 # Notes
 1. _**For codebook developers:** This page needs to be updated whenever the codebook is updated._
