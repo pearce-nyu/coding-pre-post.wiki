@@ -17,18 +17,18 @@ The following figure illustrates the hierarchy of the **Communities** dimension 
 
 # Coding Data Under the Communities Dimension
 
-When tagging data with codes under the **Communities** dimension, data is tagged with the **lowest** sub-category level, which could be either **Level-1** or **Level-2**, depending on whether the specific sub-category is an _end node_. The **Level-1** categories and their **Level-2** categories (if any) are described in the following sections. 
+When tagging data with codes under the **Communities** dimension, data is tagged with the **lowest** category level, which could be either **Level-1** or **Level-2**, depending on whether the specific category is an _end node_. The **Level-1** categories and their **Level-2** categories (if any) are described in the following sections. 
 
 
 # Level-1: Users
 
-The **Users** sub-category is a Level-1 sub-category under **Communities**. Its formal definition is as follows: 
+The **Users** category is a Level-1 category under **Communities**. Its formal definition is as follows: 
 
 | Level-1 Category  | Description    | 
 | :---              | :---           | 
 | **`Users`** | Communities, entities, or individuals that are directly involved in the use of the technology. | 
 
-**Users** has two (2) **Level-2** categories. These Level-2 categories can be used to tag data. Their formal definitions are provided below. Example excerpts are also provided for each Level-2 sub-category to illustrate statements that can be tagged by these categories. 
+**Users** has two (2) **Level-2** categories. These Level-2 categories can be used to tag data. Their formal definitions are provided below. Example excerpts are also provided for each Level-2 category to illustrate statements that can be tagged by these categories. 
 
 
 ## Level-2: Users-Specified
@@ -58,13 +58,13 @@ Example excerpts for **`Unspecified`**:
 
 # Level-1: Non-Users
 
-The **Non-Users** sub-category is a Level-1 sub-category under **Communities**. Its formal definition is as follows: 
+The **Non-Users** category is a Level-1 category under **Communities**. Its formal definition is as follows: 
 
 | Level-1 Category  | Description    | 
 | :---              | :---           | 
 | **`Non-Users`** | Communities, entities, or individuals that are not users or owners (e.g., developers, managers) of the technology. | 
 
-**Non-Users** has five (5) **Level-2** categories. These Level-2 categories can be used to tag data. Their formal definitions are provided below. Example excerpts are also provided for each Level-2 sub-category to illustrate statements that can be tagged by these categories. 
+**Non-Users** has five (5) **Level-2** categories. These Level-2 categories can be used to tag data. Their formal definitions are provided below. Example excerpts are also provided for each Level-2 category to illustrate statements that can be tagged by these categories. 
 
 
 ## Level-2: Non-Users-Thirdparty
@@ -122,13 +122,13 @@ Example excerpts for **`Other-Unspecified`**:
 
 # Level-1: Owners
 
-The **Owners** sub-category is a Level-1 sub-category under **Communities**. Its formal definition is as follows: 
+The **Owners** category is a Level-1 category under **Communities**. Its formal definition is as follows: 
 
 | Level-1 Category  | Description    | 
 | :---              | :---           | 
 | **`Owners`** | Communities, entities, or individuals that are directly involved in the ownership, development, or release of the technology. | 
 
-**Owners** has two (2) **Level-2** categories. These Level-2 categories can be used to tag data. Their formal definitions are provided below. Example excerpts are also provided for each Level-2 sub-category to illustrate statements that can be tagged by these categories. 
+**Owners** has two (2) **Level-2** categories. These Level-2 categories can be used to tag data. Their formal definitions are provided below. Example excerpts are also provided for each Level-2 category to illustrate statements that can be tagged by these categories. 
 
 
 ## Level-2: Owners-Specified
@@ -157,7 +157,7 @@ Example excerpts for **`Unspecified`**:
 
 # Level-1: None
 
-The **None** sub-category is a Level-1 sub-category under **Communities**. Its formal definition is as follows: 
+The **None** category is a Level-1 category under **Communities**. Its formal definition is as follows: 
 
 | Level-1 Category  | Description    | 
 | :---              | :---           | 
@@ -168,3 +168,4 @@ The **None** sub-category is a Level-1 sub-category under **Communities**. Its f
 # Notes
 1. _**For codebook developers:** This page needs to be updated whenever the codebook is updated._
 1. _These organizing levels may change over time based on feedback from codebook developers and users._
+
