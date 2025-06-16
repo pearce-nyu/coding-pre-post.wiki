@@ -17,12 +17,12 @@ The following figure illustrates the hierarchy of the **Impact-Scope** dimension
 
 # Coding Data Under the Impact-Scope Dimension
 
-When tagging data with codes under the **Impact-Scope** dimension, data is tagged with the **lowest** sub-category level, which could be either **Level-1** or **Level-2**, depending on whether the specific sub-category is an _end node_. The **Level-1** categories and their **Level-2** categories (if any) are described in the following sections. 
+When tagging data with codes under the **Impact-Scope** dimension, data is tagged with the **lowest** category level, which could be either **Level-1** or **Level-2**, depending on whether the specific category is an _end node_. The **Level-1** categories and their **Level-2** categories (if any) are described in the following sections. 
 
 
 # Level-1: Individual
 
-The **Individual** sub-category is a Level-1 sub-category under **Impact-Scope**. Its formal definition is as follows: 
+The **Individual** category is a Level-1 category under **Impact-Scope**. Its formal definition is as follows: 
 
 | Level-1 Category  | Description    | 
 | :---              | :---           | 
@@ -33,7 +33,7 @@ The **Individual** sub-category is a Level-1 sub-category under **Impact-Scope**
 
 # Level-1: Community-Group
 
-The **Community-Group** sub-category is a Level-1 sub-category under **Impact-Scope**. Its formal definition is as follows: 
+The **Community-Group** category is a Level-1 category under **Impact-Scope**. Its formal definition is as follows: 
 
 | Level-1 Category  | Description    | 
 | :---              | :---           | 
@@ -48,7 +48,7 @@ Example excerpts for **`Community-Group`**:
 
 # Level-1: Country-National
 
-The **Country-National** sub-category is a Level-1 sub-category under **Impact-Scope**. Its formal definition is as follows: 
+The **Country-National** category is a Level-1 category under **Impact-Scope**. Its formal definition is as follows: 
 
 | Level-1 Category  | Description    | 
 | :---              | :---           | 
@@ -59,7 +59,7 @@ The **Country-National** sub-category is a Level-1 sub-category under **Impact-S
 
 # Level-1: Global
 
-The **Global** sub-category is a Level-1 sub-category under **Impact-Scope**. Its formal definition is as follows: 
+The **Global** category is a Level-1 category under **Impact-Scope**. Its formal definition is as follows: 
 
 | Level-1 Category  | Description    | 
 | :---              | :---           | 
@@ -70,7 +70,7 @@ The **Global** sub-category is a Level-1 sub-category under **Impact-Scope**. It
 
 # Level-1: Unspecified
 
-The **Unspecified** sub-category is a Level-1 sub-category under **Impact-Scope**. Its formal definition is as follows: 
+The **Unspecified** category is a Level-1 category under **Impact-Scope**. Its formal definition is as follows: 
 
 | Level-1 Category  | Description    | 
 | :---              | :---           | 
