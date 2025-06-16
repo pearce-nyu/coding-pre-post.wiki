@@ -17,18 +17,18 @@ The following figure illustrates the hierarchy of the **Impact** dimension categ
 
 # Coding Data Under the Impact Dimension
 
-When tagging data with codes under the **Impact** dimension, data is tagged with the **lowest** sub-category level, which could be either **Level-1** or **Level-2**, depending on whether the specific sub-category is an _end node_. The **Level-1** categories and their **Level-2** categories (if any) are described in the following sections. 
+When tagging data with codes under the **Impact** dimension, data is tagged with the **lowest** category level, which could be either **Level-1** or **Level-2**, depending on whether the specific category is an _end node_. The **Level-1** categories and their **Level-2** categories (if any) are described in the following sections. 
 
 
 # Level-1: Health-Wellness
 
-The **Health-Wellness** sub-category is a Level-1 sub-category under **Impact**. Its formal definition is as follows: 
+The **Health-Wellness** category is a Level-1 category under **Impact**. Its formal definition is as follows: 
 
 | Level-1 Category  | Description    | 
 | :---              | :---           | 
 | **`Health-Wellness`** | Descriptions about benefits or harms to health and wellness (including physical and mental health). | 
 
-**Health-Wellness** has four (4) **Level-2** categories. These Level-2 categories can be used to tag data. Their formal definitions are provided below. Example excerpts are also provided for each Level-2 sub-category to illustrate statements that can be tagged by these categories. 
+**Health-Wellness** has four (4) **Level-2** categories. These Level-2 categories can be used to tag data. Their formal definitions are provided below. Example excerpts are also provided for each Level-2 category to illustrate statements that can be tagged by these categories. 
 
 
 ## Level-2: Health-Wellness-Benefit-Specified
@@ -78,13 +78,13 @@ Example excerpts for **`Harm-Unspecified`**:
 
 # Level-1: Economic-Financial
 
-The **Economic-Financial** sub-category is a Level-1 sub-category under **Impact**. Its formal definition is as follows: 
+The **Economic-Financial** category is a Level-1 category under **Impact**. Its formal definition is as follows: 
 
 | Level-1 Category  | Description    | 
 | :---              | :---           | 
 | **`Economic-Financial`** | Descriptions about benefits or harms to economic and financial status. | 
 
-**Economic-Financial** has four (4) **Level-2** categories. These Level-2 categories can be used to tag data. Their formal definitions are provided below. Example excerpts are also provided for each Level-2 sub-category to illustrate statements that can be tagged by these categories. 
+**Economic-Financial** has four (4) **Level-2** categories. These Level-2 categories can be used to tag data. Their formal definitions are provided below. Example excerpts are also provided for each Level-2 category to illustrate statements that can be tagged by these categories. 
 
 
 ## Level-2: Economic-Financial-Benefit-Specified
@@ -133,13 +133,13 @@ Example excerpts for **`Harm-Unspecified`**:
 
 # Level-1: Trust
 
-The **Trust** sub-category is a Level-1 sub-category under **Impact**. Its formal definition is as follows: 
+The **Trust** category is a Level-1 category under **Impact**. Its formal definition is as follows: 
 
 | Level-1 Category  | Description    | 
 | :---              | :---           | 
 | **`Trust`** | Descriptions about benefits or harms to trust. | 
 
-**Trust** has four (4) **Level-2** categories. These Level-2 categories can be used to tag data. Their formal definitions are provided below. Example excerpts are also provided for each Level-2 sub-category to illustrate statements that can be tagged by these categories. 
+**Trust** has four (4) **Level-2** categories. These Level-2 categories can be used to tag data. Their formal definitions are provided below. Example excerpts are also provided for each Level-2 category to illustrate statements that can be tagged by these categories. 
 
 
 ## Level-2: Trust-Benefit-Specified
@@ -191,13 +191,13 @@ Example excerpts for **`Harm-Unspecified`**:
 
 # Level-1: Privacy
 
-The **Privacy** sub-category is a Level-1 sub-category under **Impact**. Its formal definition is as follows: 
+The **Privacy** category is a Level-1 category under **Impact**. Its formal definition is as follows: 
 
 | Level-1 Category  | Description    | 
 | :---              | :---           | 
 | **`Privacy`** | Descriptions about benefits or harms to privacy. | 
 
-**Privacy** has four (4) **Level-2** categories. These Level-2 categories can be used to tag data. Their formal definitions are provided below. Example excerpts are also provided for each Level-2 sub-category to illustrate statements that can be tagged by these categories. 
+**Privacy** has four (4) **Level-2** categories. These Level-2 categories can be used to tag data. Their formal definitions are provided below. Example excerpts are also provided for each Level-2 category to illustrate statements that can be tagged by these categories. 
 
 
 ## Level-2: Privacy-Benefit-Specified
@@ -245,13 +245,13 @@ Example excerpts for **`Harm-Unspecified`**:
 
 # Level-1: Accessibility-Inclusion
 
-The **Accessibility-Inclusion** sub-category is a Level-1 sub-category under **Impact**. Its formal definition is as follows: 
+The **Accessibility-Inclusion** category is a Level-1 category under **Impact**. Its formal definition is as follows: 
 
 | Level-1 Category  | Description    | 
 | :---              | :---           | 
 | **`Accessibility-Inclusion`** | Descriptions about benefits or harms to accessibility to or use of technology and designs of technologies that include/exclude groups/communities. | 
 
-**Accessibility-Inclusion** has two (2) **Level-2** categories. These Level-2 categories can be used to tag data. Their formal definitions are provided below. Example excerpts are also provided for each Level-2 sub-category to illustrate statements that can be tagged by these categories. 
+**Accessibility-Inclusion** has two (2) **Level-2** categories. These Level-2 categories can be used to tag data. Their formal definitions are provided below. Example excerpts are also provided for each Level-2 category to illustrate statements that can be tagged by these categories. 
 
 
 ## Level-2: Accessibility-Inclusion-Benefit
@@ -277,13 +277,13 @@ Example excerpts for **`Harm`**:
 
 # Level-1: Transparency
 
-The **Transparency** sub-category is a Level-1 sub-category under **Impact**. Its formal definition is as follows: 
+The **Transparency** category is a Level-1 category under **Impact**. Its formal definition is as follows: 
 
 | Level-1 Category  | Description    | 
 | :---              | :---           | 
 | **`Transparency`** | Descriptions about benefits or harms to transparency. | 
 
-**Transparency** has two (2) **Level-2** categories. These Level-2 categories can be used to tag data. Their formal definitions are provided below. Example excerpts are also provided for each Level-2 sub-category to illustrate statements that can be tagged by these categories. 
+**Transparency** has two (2) **Level-2** categories. These Level-2 categories can be used to tag data. Their formal definitions are provided below. Example excerpts are also provided for each Level-2 category to illustrate statements that can be tagged by these categories. 
 
 
 ## Level-2: Transparency-Benefit
@@ -305,13 +305,13 @@ Example excerpts for **`Benefit`**:
 
 # Level-1: Process
 
-The **Process** sub-category is a Level-1 sub-category under **Impact**. Its formal definition is as follows: 
+The **Process** category is a Level-1 category under **Impact**. Its formal definition is as follows: 
 
 | Level-1 Category  | Description    | 
 | :---              | :---           | 
 | **`Process`** | Descriptions about benefits or harms to processes excluding data processing. | 
 
-**Process** has two (2) **Level-2** categories. These Level-2 categories can be used to tag data. Their formal definitions are provided below. Example excerpts are also provided for each Level-2 sub-category to illustrate statements that can be tagged by these categories. 
+**Process** has two (2) **Level-2** categories. These Level-2 categories can be used to tag data. Their formal definitions are provided below. Example excerpts are also provided for each Level-2 category to illustrate statements that can be tagged by these categories. 
 
 
 ## Level-2: Process-Benefit
@@ -339,6 +339,7 @@ Example excerpts for **`Harm`**:
 # Notes
 1. _**For codebook developers:** This page needs to be updated whenever the codebook is updated._
 1. _These organizing levels may change over time based on feedback from codebook developers and users._
+
 
 
 
