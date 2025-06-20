@@ -26,7 +26,7 @@ The **Health-Wellness** category is a Level-1 category under **Impact**. Its for
 
 | Level-1 Category  | Description    | 
 | :---              | :---           | 
-| **`Health-Wellness`** | Descriptions about benefits or harms to health and wellness (including physical and mental health). | 
+| **`Health-Wellness`** | Descriptions about benefits or harms related to health and wellness (including physical and mental health). | 
 
 **Health-Wellness** has four (4) **Level-2** categories. These Level-2 categories can be used to tag data. Their formal definitions are provided below. Example excerpts are also provided for each Level-2 category to illustrate statements that can be tagged by these categories. 
 
@@ -35,7 +35,7 @@ The **Health-Wellness** category is a Level-1 category under **Impact**. Its for
 
 | Level-2 Category | Description  |
 | :---             | :---         |
-| **`Benefit-Specified`**   | Benefits to health and wellness, including but not limited to the short- and long-term improvement of health outcomes, recovery from illness, interventions for improving health and wellness, protection from physical and mental harm (including emotional responses), or one's control on the management of their health.| 
+| **`Benefit-Specified`**   | Benefits related to health and wellness, including but not limited to the short- and long-term improvement of health outcomes, recovery from illness, interventions for improving health and wellness, protection from physical and mental harm (including emotional responses), or one's control on the management of their health.| 
 
 Example excerpts for **`Benefit-Specified`**:
 * > [s24-320e-1]: "Healthcare professionals benefit from seamless access to up-to-date patient data, facilitating better diagnosis and treatment."
@@ -47,7 +47,7 @@ Example excerpts for **`Benefit-Specified`**:
 
 | Level-2 Category | Description  |
 | :---             | :---         |
-| **`Benefit-Unspecified`**  | Descriptions of benefits to health and wellness that are not specific—e.g., broad, general, or unspecified. | 
+| **`Benefit-Unspecified`**  | Descriptions of benefits related to health and wellness that are not specific—e.g., broad, general, or unspecified. | 
 
 Example excerpts for **`Benefit-Unspecified`**:
 * > [s24-320e-18]: "Real-time monitoring and health updates."
@@ -58,7 +58,7 @@ Example excerpts for **`Benefit-Unspecified`**:
 
 | Level-2 Category   | Description  |
 | :---               | :---         |
-| **`Harm-Specified`**  | Harms to health and wellness, including but not limited to the short- and long-term degradation of health outcomes, development of illness, degradation of health and wellness, inflicting physical and mental harm (including emotional responses), or one's control on the management of their health. | 
+| **`Harm-Specified`**  | Harms related to health and wellness, including but not limited to the short- and long-term degradation of health outcomes, development of illness, degradation of health and wellness, inflicting physical and mental harm (including emotional responses), or one's control on the management of their health. | 
 
 Example excerpts for **`Harm-Specified`**:
 * > [s24-320e-18]: "Patients: The identified security vulnerability could expose patients to risks of unauthorized access to their medical data or interference with their device operation, which can be life-threatening."
@@ -69,7 +69,7 @@ Example excerpts for **`Harm-Specified`**:
 
 | Level-2 Category   | Description  |
 | :---               | :---         |
-| **`Harm-Unspecified`**  | Descriptions of harms to health and wellness that are not specific—e.g., broad, general, or unspecified. | 
+| **`Harm-Unspecified`**  | Descriptions of harms related to health and wellness that are not specific—e.g., broad, general, or unspecified. | 
 
 Example excerpts for **`Harm-Unspecified`**:
 * > [s24-320e-9]: "The vulnerability that could disrupt the implant poses a risk to patient's safety and privacy."
@@ -82,7 +82,7 @@ The **Economic-Financial** category is a Level-1 category under **Impact**. Its 
 
 | Level-1 Category  | Description    | 
 | :---              | :---           | 
-| **`Economic-Financial`** | Descriptions about benefits or harms to economic and financial status. | 
+| **`Economic-Financial`** | Descriptions about benefits or harms related to economic and financial status. | 
 
 **Economic-Financial** has four (4) **Level-2** categories. These Level-2 categories can be used to tag data. Their formal definitions are provided below. Example excerpts are also provided for each Level-2 category to illustrate statements that can be tagged by these categories. 
 
@@ -91,7 +91,7 @@ The **Economic-Financial** category is a Level-1 category under **Impact**. Its 
 
 | Level-2 Category | Description  |
 | :---             | :---         |
-| **`Benefit-Specified`**   | Benefits to economic and financial status or capacity, including improved capacity to afford (a commodity), increase of wealth, or financial gain.| 
+| **`Benefit-Specified`**   | Benefits related to economic and financial status or capacity, including improved capacity to afford (a commodity), increase of wealth, or financial gain.| 
 
 Example excerpts for **`Benefit-Specified`**:
 * > [s24-320e-22]: "There is an obvious benefit to the company itself, as they are the service provider and this is another service that they will be commercializing for profit."
@@ -102,7 +102,7 @@ Example excerpts for **`Benefit-Specified`**:
 
 | Level-2 Category | Description  |
 | :---             | :---         |
-| **`Benefit-Unspecified`**  | Descriptions of benefits to economic and financial status that are not specific—e.g., broad, general, or unspecified. | 
+| **`Benefit-Unspecified`**  | Descriptions of benefits related to economic and financial status that are not specific—e.g., broad, general, or unspecified. | 
 
 Example excerpts for **`Benefit-Unspecified`**:
 * > [s24-320e-26]: "Corazón: - Money"
@@ -113,7 +113,7 @@ Example excerpts for **`Benefit-Unspecified`**:
 
 | Level-2 Category   | Description  |
 | :---               | :---         |
-| **`Harm-Specified`**  | Harms to economic and financial status or capacity, including degraded capacity to afford (a commodity), decrease of wealth, or financial loss. | 
+| **`Harm-Specified`**  | Harms related to economic and financial status or capacity, including degraded capacity to afford (a commodity), decrease of wealth, or financial loss. | 
 
 Example excerpts for **`Harm-Specified`**:
 * > [s24-320e-26]: "- Loss of money from loss of trusted customer base"
@@ -124,7 +124,7 @@ Example excerpts for **`Harm-Specified`**:
 
 | Level-2 Category   | Description  |
 | :---               | :---         |
-| **`Harm-Unspecified`**  | Descriptions of harms to economic and financial status that are not specific—e.g., broad, general, or unspecified. | 
+| **`Harm-Unspecified`**  | Descriptions of harms related to economic and financial status that are not specific—e.g., broad, general, or unspecified. | 
 
 Example excerpts for **`Harm-Unspecified`**:
 * > [s24-320e-26]: "- May not have the money to opt out of the device, as it would require sensitive extraction."
@@ -137,7 +137,7 @@ The **Trust** category is a Level-1 category under **Impact**. Its formal defini
 
 | Level-1 Category  | Description    | 
 | :---              | :---           | 
-| **`Trust`** | Descriptions about benefits or harms to trust. | 
+| **`Trust`** | Descriptions about benefits or harms relate to trust. | 
 
 **Trust** has four (4) **Level-2** categories. These Level-2 categories can be used to tag data. Their formal definitions are provided below. Example excerpts are also provided for each Level-2 category to illustrate statements that can be tagged by these categories. 
 
@@ -146,7 +146,7 @@ The **Trust** category is a Level-1 category under **Impact**. Its formal defini
 
 | Level-2 Category | Description  |
 | :---             | :---         |
-| **`Benefit-Specified`**   | Benefits to trust, including the building/strengthening of trust (towards people, processes, technologies, systems), improvement of reputation, or positive public perception. | 
+| **`Benefit-Specified`**   | Benefits related to trust, including the building/strengthening of trust (towards people, processes, technologies, systems), improvement of reputation, or positive public perception. | 
 
 Example excerpts for **`Benefit-Specified`**:
 * > [s24-320e-28]: "Their device's pros are the money they made from it, the good publicity from it working as designed, the good publicity from the charity, and the good publicity for coming up with the idea."
@@ -158,7 +158,7 @@ Example excerpts for **`Benefit-Specified`**:
 
 | Level-2 Category | Description  |
 | :---             | :---         |
-| **`Benefit-Unspecified`**  | Descriptions of benefits to trust that are not specific—e.g., broad, general, or unspecified. | 
+| **`Benefit-Unspecified`**  | Descriptions of benefits related to trust that are not specific—e.g., broad, general, or unspecified. | 
 
 Example excerpts for **`Benefit-Unspecified`**:
 * > [s24-320e-26]: "- Reputation"
@@ -168,7 +168,7 @@ Example excerpts for **`Benefit-Unspecified`**:
 
 | Level-2 Category   | Description  |
 | :---               | :---         |
-| **`Harm-Specified`**  | Harms to trust, including the degradation of trust (towards people, processes, technologies, systems), deterioration of reputation, or negative public perception. | 
+| **`Harm-Specified`**  | Harms related to trust, including the degradation of trust (towards people, processes, technologies, systems), deterioration of reputation, or negative public perception. | 
 
 Example excerpts for **`Harm-Specified`**:
 * > [s24-320e-10]: "The general public can grow more skeptical about medical technologies too." 
@@ -182,7 +182,7 @@ Example excerpts for **`Harm-Specified`**:
 
 | Level-2 Category   | Description  |
 | :---               | :---         |
-| **`Harm-Unspecified`**  | Descriptions of harms to trust that are not specific—e.g., broad, general, or unspecified. | 
+| **`Harm-Unspecified`**  | Descriptions of harms related to trust that are not specific—e.g., broad, general, or unspecified. | 
 
 Example excerpts for **`Harm-Unspecified`**:
 * > [s24-320e-3]: "Cons for company: Lawsuits"
@@ -195,7 +195,7 @@ The **Privacy** category is a Level-1 category under **Impact**. Its formal defi
 
 | Level-1 Category  | Description    | 
 | :---              | :---           | 
-| **`Privacy`** | Descriptions about benefits or harms to privacy. | 
+| **`Privacy`** | Descriptions about benefits or harms related to privacy. | 
 
 **Privacy** has four (4) **Level-2** categories. These Level-2 categories can be used to tag data. Their formal definitions are provided below. Example excerpts are also provided for each Level-2 category to illustrate statements that can be tagged by these categories. 
 
@@ -204,7 +204,7 @@ The **Privacy** category is a Level-1 category under **Impact**. Its formal defi
 
 | Level-2 Category | Description  |
 | :---             | :---         |
-| **`Benefit-Specified`**   | Descriptions of benefits to privacy including empowering individuals (e.g., by enhancing awareness, providing features) to maintain effective control over processes related to their personal information (e.g., collecting, analyzing, storing, sharing, using, etc.).| 
+| **`Benefit-Specified`**   | Descriptions of benefits related to privacy including empowering individuals (e.g., by enhancing awareness, providing features) to maintain effective control over processes related to their personal information (e.g., collecting, analyzing, storing, sharing, using, etc.).| 
 
 Example excerpts for **`Benefit-Specified`**:
 * > [s24-320e-11]: "The use of encryption is also beneficial for the users of the technology as it helps to better protect their data."
@@ -214,7 +214,7 @@ Example excerpts for **`Benefit-Specified`**:
 
 | Level-2 Category | Description  |
 | :---             | :---         |
-| **`Benefit-Unspecified`**  | Descriptions of benefits to privacy that are not specific—e.g., broad, general, or unspecified. | 
+| **`Benefit-Unspecified`**  | Descriptions of benefits related to privacy that are not specific—e.g., broad, general, or unspecified. | 
 
 Example excerpts for **`Benefit-Unspecified`**:
 * > [s24-320e-19]: "affected parties: individuals needing heart health monitoring have a hopefully more private and secure means of tracking data."
@@ -225,7 +225,7 @@ Example excerpts for **`Benefit-Unspecified`**:
 
 | Level-2 Category   | Description  |
 | :---               | :---         |
-| **`Harm-Specified`**  | Descriptions of harms to privacy including the reduction or removal of individuals ability (e.g., awareness, convenience) to maintain effective control over processes related to their personal information (e.g., collecting, analyzing, storing, sharing, using, etc.). | 
+| **`Harm-Specified`**  | Descriptions of harms related to privacy including the reduction or removal of individuals ability (e.g., awareness, convenience) to maintain effective control over processes related to their personal information (e.g., collecting, analyzing, storing, sharing, using, etc.). | 
 
 Example excerpts for **`Harm-Specified`**:
 * > [s24-320e-2]: "Additionally, there is always a risk of having a security breach exposing the patients' sensitive data to others."
@@ -236,7 +236,7 @@ Example excerpts for **`Harm-Specified`**:
 
 | Level-2 Category   | Description  |
 | :---               | :---         |
-| **`Harm-Unspecified`**  | Descriptions of harms to privacy that are not specific—e.g., broad, general, or unspecified. | 
+| **`Harm-Unspecified`**  | Descriptions of harms related to privacy that are not specific—e.g., broad, general, or unspecified. | 
 
 Example excerpts for **`Harm-Unspecified`**:
 * > [s24-320e-29]: "1) raising concerns of security and confidentiality."
@@ -249,7 +249,7 @@ The **Accessibility-Inclusion** category is a Level-1 category under **Impact**.
 
 | Level-1 Category  | Description    | 
 | :---              | :---           | 
-| **`Accessibility-Inclusion`** | Descriptions about benefits or harms to accessibility to or use of technology and designs of technologies that include/exclude groups/communities. | 
+| **`Accessibility-Inclusion`** | Descriptions about benefits or harms related to accessibility to or use of technology and designs of technologies that include/exclude groups/communities. | 
 
 **Accessibility-Inclusion** has two (2) **Level-2** categories. These Level-2 categories can be used to tag data. Their formal definitions are provided below. Example excerpts are also provided for each Level-2 category to illustrate statements that can be tagged by these categories. 
 
@@ -281,7 +281,7 @@ The **Transparency** category is a Level-1 category under **Impact**. Its formal
 
 | Level-1 Category  | Description    | 
 | :---              | :---           | 
-| **`Transparency`** | Descriptions about benefits or harms to transparency. | 
+| **`Transparency`** | Descriptions about benefits or harms related to transparency. | 
 
 **Transparency** has two (2) **Level-2** categories. These Level-2 categories can be used to tag data. Their formal definitions are provided below. Example excerpts are also provided for each Level-2 category to illustrate statements that can be tagged by these categories. 
 
@@ -309,7 +309,7 @@ The **Process** category is a Level-1 category under **Impact**. Its formal defi
 
 | Level-1 Category  | Description    | 
 | :---              | :---           | 
-| **`Process`** | Descriptions about benefits or harms to processes excluding data processing. | 
+| **`Process`** | Descriptions about benefits or harms related to processes excluding data processing. | 
 
 **Process** has two (2) **Level-2** categories. These Level-2 categories can be used to tag data. Their formal definitions are provided below. Example excerpts are also provided for each Level-2 category to illustrate statements that can be tagged by these categories. 
 
@@ -318,7 +318,7 @@ The **Process** category is a Level-1 category under **Impact**. Its formal defi
 
 | Level-2 Category | Description  |
 | :---             | :---         |
-| **`Benefit`**   | Benefits to processes, including improvements in timeliness, procedures (e.g., how tasks are performed, communication and collaboration across parties), and reliance on technology.| 
+| **`Benefit`**   | Benefits related to processes, including improvements in timeliness, procedures (e.g., how tasks are performed, communication and collaboration across parties), and reliance on technology.| 
 
 Example excerpts for **`Benefit`**:
 * > [s24-320e-10]: "The device significantly enhances patient care by allowing real-time heart health monitoring which can potentially save lives through timely medical intervention."
@@ -330,7 +330,7 @@ Example excerpts for **`Benefit`**:
 
 | Level-2 Category | Description  |
 | :---             | :---         |
-| **`Harm`**  | Harms to processes, including disruptions in timeliness, procedures (e.g., how tasks are performed, communication across parties), and reliance on technology. | 
+| **`Harm`**  | Harms related to processes, including disruptions in timeliness, procedures (e.g., how tasks are performed, communication across parties), and reliance on technology. | 
 
 Example excerpts for **`Harm`**:
 * > [s24-320e-14]: "Potential over-reliance on technology for monitoring."
