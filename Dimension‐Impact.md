@@ -137,7 +137,7 @@ The **Trust** category is a Level-1 category under **Impact**. Its formal defini
 
 | Level-1 Category  | Description    | 
 | :---              | :---           | 
-| **`Trust`** | Descriptions about benefits or harms relate to trust. | 
+| **`Trust`** | Descriptions about benefits or harms related to trust. | 
 
 **Trust** has four (4) **Level-2** categories. These Level-2 categories can be used to tag data. Their formal definitions are provided below. Example excerpts are also provided for each Level-2 category to illustrate statements that can be tagged by these categories. 
 
