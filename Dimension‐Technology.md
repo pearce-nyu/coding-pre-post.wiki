@@ -207,6 +207,15 @@ The **Resources** category is a Level-1 category under **Technology**. Its forma
 
 **Resources** has three (3) **Level-2** categories. These Level-2 categories can be used to tag data. Their formal definitions are provided below. Example excerpts are also provided for each Level-2 category to illustrate statements that can be tagged by these categories. 
 
+## Level-2: Resources-Unspecified
+
+| Level-2 Category | Description  |
+| :---             | :---         |
+| **`Unspecified`**   | Descriptions about resources that are broad, general, or unspecified, without referencing specific instances or qualities about resources. | 
+
+Example excerpts for **`Unspecified`**:
+* > [s24-320e-3]: _"May take a lot of time and resources to fix the ML technology behind their content blocker."_
+
 
 ## Level-2: Resources-Hardware
 
