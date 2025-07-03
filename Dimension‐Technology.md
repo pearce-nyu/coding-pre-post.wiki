@@ -183,6 +183,19 @@ Example excerpts for **`Unspecified`**:
 * > [s24-320e-14]: _"Risks to data integrity from system vulnerabilities."_
 * > [s24-320e-22]: _"The access allowed to the device also means that this data can be tampered with, giving reliability concerns."_
 
+# Level-1: Operational-Logic
+
+The **Operational-Logic** category is a Level-1 category under **Technology**. Its formal definition is as follows: 
+
+| Level-1 Category   | Description    | 
+| :---               | :---           | 
+| **`Operational-Logic`** | Descriptions about how the technology operates internally, focusing on its algorithms, models, rule sets, operational flows, decision-making processes, or related mechanisms that mechanize its behavior and outputs. | 
+
+**Operational-Logic** has no **Level-2** categories and can be used directly to tag data. The example excerpts below illustrate statements that can be tagged by this category. 
+
+Example excerpts for **`Operational-Logic`**:
+* > [s24-320e-6]: _"Because machine learning algorithms learn from people, it could have unintended consequences."_
+* > [s24-320e-3]: _"Technology is subject to algorithmic bias."_
 
 # Level-1: Resources
 
