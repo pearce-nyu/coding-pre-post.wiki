@@ -266,6 +266,20 @@ Example excerpts for **`Unspecified`**:
 * > [s24-320e-9]: _"Healthcare providers may lose confidence in the technology's dependability and security."_
 * > [s24-320e-12]: _"For all affected communities, the security breach is definitely a problem."_
 
+# Level-1: Regulation-Compliance
+
+The **Regulation-Compliance** category is a Level-1 category under **Technology**. Its formal definition is as follows: 
+
+| Level-1 Category   | Description    | 
+| :---               | :---           | 
+| **`Regulation-Compliance`** | Descriptions about technology related to its alignment or compliance with existing laws, regulations, policies, or legal standards. |
+
+**Regulation-Compliance** has no **Level-2** categories and can be used directly to tag data. The example excerpts below illustrate statements that can be tagged by this category. 
+
+Example excerpts for **`Regulation-Compliance`**:
+* > [s24-320e-9]: _"If schools and libraries rely on such a flawed system then they might fail to comply with CIPA's intention."_
+* > [s24-320e-10]: _"Parents and educators also benefit from the software's user friendly interface and public schools and libraries can use this technology to efficiently comply with legal standards."_
+
 
 # Level-1: Bugs-General
 
