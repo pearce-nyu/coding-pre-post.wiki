@@ -331,7 +331,7 @@ Example excerpts for **`Benefit`**:
 | :---             | :---         |
 | **`Harm`**  | Harms related to information quality including but not limited to inaccurate or incomplete representation of a subject matter or real-world contexts, limited availability of information, lack of suitability for various audiences, or challenges towards awareness and learning.| 
 
-Example excerpts for **`Harms`**:
+Example excerpts for **`Harm`**:
 * > [s24-320e-1]: "Parents and educators may face unintended censorship of educational and informational content due to errors in the filtering algorithm, limiting children's access to valuable resources."
 * > [s24-320e-9]: "The public is concerned about automated filtering systems' potential for unintended censorship."
 
