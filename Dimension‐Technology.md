@@ -205,7 +205,7 @@ The **Resources** category is a Level-1 category under **Technology**. Its forma
 | :---             | :---           | 
 | **`Resources`**  | Descriptions about the computational and/or natural resources that are associated with the development or use of the technology. | 
 
-**Resources** has three (3) **Level-2** categories. These Level-2 categories can be used to tag data. Their formal definitions are provided below. Example excerpts are also provided for each Level-2 category to illustrate statements that can be tagged by these categories. 
+**Resources** has four (4) **Level-2** categories. These Level-2 categories can be used to tag data. Their formal definitions are provided below. Example excerpts are also provided for each Level-2 category to illustrate statements that can be tagged by these categories. 
 
 ## Level-2: Resources-Unspecified
 
