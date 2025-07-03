@@ -303,6 +303,38 @@ Example excerpts for **`Benefit`**:
 | **`Harm`**  | Descriptions about harms related to providing incomplete, confusing, or insufficient information to different communities and stakeholders about how the technology operates, handles data, or potentially impacts people. | 
 
 
+# Level-1: Information-Quality
+
+The **Information-Quality** category is a Level-1 category under **Impact**. Its formal definition is as follows: 
+
+| Level-1 Category  | Description    | 
+| :---              | :---           | 
+| **`Information-Quality`** | Descriptions about benefits or harms related to information quality. | 
+
+**Information-Quality** has two (2) **Level-2** categories. These Level-2 categories can be used to tag data. Their formal definitions are provided below. Example excerpts are also provided for each Level-2 category to illustrate statements that can be tagged by these categories. 
+
+
+## Level-2: Information-Quality-Benefit
+
+| Level-2 Category | Description  |
+| :---             | :---         |
+| **`Benefit`**   | Benefits related to information quality including but not limited to accurate or complete representation of a subject matter or real-world contexts, availability of information, suitability for various audiences, or uses towards awareness and learning.| 
+
+Example excerpts for **`Benefit`**:
+* > [s24-320e-26]: "Easy and accessible way to check and monitor their heart health 24/7."
+* > [s24-320e-10]: "Blocker Plus provides a safer online environment for children and minors by blocking access to content deemed harmful which align with CIPA's requirements."
+
+
+## Level-2: Information-Quality-Harm
+
+| Level-2 Category | Description  |
+| :---             | :---         |
+| **`Harm`**  | Harms related to information quality including but not limited to inaccurate or incomplete representation of a subject matter or real-world contexts, limited availability of information, lack of suitability for various audiences, or challenges towards awareness and learning.| 
+
+Example excerpts for **`Harms`**:
+* > [s24-320e-1]: "Parents and educators may face unintended censorship of educational and informational content due to errors in the filtering algorithm, limiting children's access to valuable resources."
+* > [s24-320e-9]: "The public is concerned about automated filtering systems' potential for unintended censorship."
+
 # Level-1: Process
 
 The **Process** category is a Level-1 category under **Impact**. Its formal definition is as follows: 
