@@ -256,7 +256,7 @@ The **Security** category is a Level-1 category under **Technology**. Its formal
 
 | Level-2 Category | Description  |
 | :---             | :---         |
-| **`Specified`**  | Descriptions about technology's security measures including but not limited to access control, encryption, anonymization, and backup/recovery for securing data (e.g., user or owner data), systems (e.g., physical and operational), or other assets from unauthorized access or manipulation. | 
+| **`Specified`**  | Descriptions about technology's security measures including but not limited to access control, encryption, anonymization, and backup/recovery for securing data (e.g., user or owner data), systems (e.g., physical and operational), or other technological assets from unauthorized access or manipulation. | 
 
 Example excerpts for **`Specified`**:
 * > [s24-320e-3]: _"Pros for users: Incorporated data encryption algorithms between phone and implant"_
