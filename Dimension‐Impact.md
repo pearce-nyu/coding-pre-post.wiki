@@ -35,7 +35,7 @@ The **Health-Wellness** category is a Level-1 category under **Impact**. Its for
 
 | Level-2 Category | Description  |
 | :---             | :---         |
-| **`Benefit-Specified`**   | Benefits related to health and wellness, including but not limited to the short- and long-term improvement of health outcomes, recovery from illness, interventions for improving health and wellness, protection from physical and mental harm (including emotional responses), or one's control on the management of their health.| 
+| **`Benefit-Specified`**   | Benefits related to health and wellness, including but not limited to the short- and long-term improvement of health outcomes, recovery from illness, interventions for improving health and wellness, protection/safety from physical and mental harm (including emotional responses), or one's control on the management of their health.| 
 
 Example excerpts for **`Benefit-Specified`**:
 * > [s24-320e-1]: "Healthcare professionals benefit from seamless access to up-to-date patient data, facilitating better diagnosis and treatment."
