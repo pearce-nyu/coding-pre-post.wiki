@@ -195,16 +195,6 @@ The **Resources** category is a Level-1 category under **Technology**. Its forma
 
 **Resources** has four (4) **Level-2** categories. These Level-2 categories can be used to tag data. Their formal definitions are provided below. Example excerpts are also provided for each Level-2 category to illustrate statements that can be tagged by these categories. 
 
-## Level-2: Resources-Other (`r-other`)
-
-| Level-2 Category | Description  |
-| :---             | :---         |
-| **`r-other`**   | Descriptions about resources that are broad, general, or unspecified, without referencing specific instances or qualities about resources. | 
-
-Example excerpts for **`r-other`**:
-* > [s24-320e-3]: _"May take a lot of time and resources to fix the ML technology behind their content blocker."_
-
-
 ## Level-2: Resources-Hardware (`r-hardware`)
 
 | Level-2 Category | Description  |
@@ -228,6 +218,15 @@ Example excerpts for **`r-hardware`**:
 | :---                    | :---         |
 | **`r-natural-resources`** | Descriptions about natural resources that are needed to process and execute operations, including but not limited to energy, minerals, water, and/or land resources. | 
 
+## Level-2: Resources-Other (`r-other`)
+
+| Level-2 Category | Description  |
+| :---             | :---         |
+| **`r-other`**   | Descriptions about resources that are broad, general, or unspecified, without referencing specific instances or qualities about resources. | 
+
+Example excerpts for **`r-other`**:
+* > [s24-320e-3]: _"May take a lot of time and resources to fix the ML technology behind their content blocker."_
+
 
 # Level-1: Security
 
@@ -235,7 +234,7 @@ The **Security** category is a Level-1 category under **Technology**. Its formal
 
 | Level-1 Category | Description    | 
 | :---             | :---           | 
-| **`Security`**   | Descriptions about technical measures for protecting the technology from unauthorized access or manipulation. | 
+| **`Security`**   | Descriptions about technology's security measures including but not limited to access control, encryption, anonymization, and backup/recovery for securing data (e.g., user or owner data), systems (e.g., physical and operational), or other technological assets from unauthorized access or manipulation. | 
 
 **Security** has no **Level-2** categories and can be used directly to tag data. The example excerpts below illustrate statements that can be tagged by this category. 
 
