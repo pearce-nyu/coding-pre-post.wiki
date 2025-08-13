@@ -222,7 +222,7 @@ The **Information-Quality** category is a Level-1 category under **Impact**. Its
 
 | Level-1 Category  | Description    | 
 | :---              | :---           | 
-| **`Information-Quality`** | Descriptions about benefits or harms related to information quality. | 
+| **`Information-Quality`** | Descriptions about benefits or harms related to the quality of information that people view or access through the technology or as its output. | 
 
 **Information-Quality** has two (2) **Level-2** categories. These Level-2 categories can be used to tag data. Their formal definitions are provided below. Example excerpts are also provided for each Level-2 category to illustrate statements that can be tagged by these categories. 
 
@@ -263,7 +263,7 @@ The **Process** category is a Level-1 category under **Impact**. Its formal defi
 
 | Level-2 Category | Description  |
 | :---             | :---         |
-| **`po-benefit`**   | Benefits related to processes, including improvements in timeliness, procedures (e.g., how tasks are performed, communication and collaboration across parties), and reliance on technology.| 
+| **`po-benefit`**   | Benefits related to processes, including improvements in timeliness, procedures (e.g., how tasks are performed, communication and collaboration across parties), or reliance on technology.| 
 
 Example excerpts for **`po-benefit`**:
 * > [s24-320e-10]: "The device significantly enhances patient care by allowing real-time heart health monitoring which can potentially save lives through timely medical intervention."
@@ -275,7 +275,7 @@ Example excerpts for **`po-benefit`**:
 
 | Level-2 Category | Description  |
 | :---             | :---         |
-| **`po-harm`**  | Harms related to processes, including disruptions in timeliness, procedures (e.g., how tasks are performed, communication across parties), and reliance on technology. | 
+| **`po-harm`**  | Harms related to processes, including disruptions in timeliness, procedures (e.g., how tasks are performed, communication across parties), or reliance on technology. | 
 
 Example excerpts for **`po-harm`**:
 * > [s24-320e-14]: "Potential over-reliance on technology for monitoring."
