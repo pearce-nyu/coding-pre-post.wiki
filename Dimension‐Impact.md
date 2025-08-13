@@ -28,7 +28,7 @@ The **Health-Wellness** category is a Level-1 category under **Impact**. Its for
 | :---              | :---           | 
 | **`Health-Wellness`** | Descriptions about benefits or harms related to health and wellness (including physical and mental health). | 
 
-**Health-Wellness** has four (4) **Level-2** categories. These Level-2 categories can be used to tag data. Their formal definitions are provided below. Example excerpts are also provided for each Level-2 category to illustrate statements that can be tagged by these categories. 
+**Health-Wellness** has two (2) **Level-2** categories. These Level-2 categories can be used to tag data. Their formal definitions are provided below. Example excerpts are also provided for each Level-2 category to illustrate statements that can be tagged by these categories. 
 
 
 ## Level-2: Health-Wellness-Benefit (`hw-benefit`)
@@ -64,7 +64,7 @@ The **Economic-Financial** category is a Level-1 category under **Impact**. Its 
 | :---              | :---           | 
 | **`Economic-Financial`** | Descriptions about benefits or harms related to economic and financial status. | 
 
-**Economic-Financial** has four (4) **Level-2** categories. These Level-2 categories can be used to tag data. Their formal definitions are provided below. Example excerpts are also provided for each Level-2 category to illustrate statements that can be tagged by these categories. 
+**Economic-Financial** has two (2) **Level-2** categories. These Level-2 categories can be used to tag data. Their formal definitions are provided below. Example excerpts are also provided for each Level-2 category to illustrate statements that can be tagged by these categories. 
 
 
 ## Level-2: Economic-Financial-Benefit (`ef-benefit`)
@@ -99,7 +99,7 @@ The **Trust** category is a Level-1 category under **Impact**. Its formal defini
 | :---              | :---           | 
 | **`Trust`** | Descriptions about benefits or harms related to trust. | 
 
-**Trust** has four (4) **Level-2** categories. These Level-2 categories can be used to tag data. Their formal definitions are provided below. Example excerpts are also provided for each Level-2 category to illustrate statements that can be tagged by these categories. 
+**Trust** has two (2) **Level-2** categories. These Level-2 categories can be used to tag data. Their formal definitions are provided below. Example excerpts are also provided for each Level-2 category to illustrate statements that can be tagged by these categories. 
 
 
 ## Level-2: Trust-Benefit (`tu-benefit`)
@@ -134,7 +134,7 @@ The **Privacy** category is a Level-1 category under **Impact**. Its formal defi
 | :---              | :---           | 
 | **`Privacy`** | Descriptions about benefits or harms related to privacy. | 
 
-**Privacy** has four (4) **Level-2** categories. These Level-2 categories can be used to tag data. Their formal definitions are provided below. Example excerpts are also provided for each Level-2 category to illustrate statements that can be tagged by these categories. 
+**Privacy** has two (2) **Level-2** categories. These Level-2 categories can be used to tag data. Their formal definitions are provided below. Example excerpts are also provided for each Level-2 category to illustrate statements that can be tagged by these categories. 
 
 
 ## Level-2: Privacy-Benefit (`pr-benefit`)
