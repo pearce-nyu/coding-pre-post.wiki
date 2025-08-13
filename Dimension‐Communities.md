@@ -26,7 +26,7 @@ The **Users** category is a Level-1 category under **Communities**. Its formal d
 
 | Level-1 Category  | Description    | 
 | :---              | :---           | 
-| **`users`** | Descriptions about communities, entities, or individuals that are directly involved in the use of the technology. | 
+| **`Users`** | Descriptions about communities, entities, or individuals that are directly involved in the use of the technology. | 
 
 **Users** has no **Level-2** categories and can be used directly to tag data.
 
