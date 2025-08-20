@@ -7,7 +7,7 @@ The following section lists and describes the highest-level codebook categories 
 
 
 # Dimensions
-The highest organizing level of the codebook are the **Dimensions**. The codebook is currently composed of four (4) dimensions. Click on each of the dimensions below to read about the categories within each dimension and how to use the categories to tag student responses. 
+The highest organizing level of the codebook are the **Dimensions**. The codebook is currently composed of four (4) dimensions. Click on each of the **Dimensions** in the table below to read about the categories within each dimension and how to use the categories to tag student responses. 
 
 | Dimension      | Description    | 
 | :---           | :---           | 
