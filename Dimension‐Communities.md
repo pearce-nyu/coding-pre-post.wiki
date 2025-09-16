@@ -31,12 +31,11 @@ The **Users** category is a Level-1 category under **Communities**. Its formal d
 **Users** has no **Level-2** categories and can be used directly to tag data.
 
 Example excerpts for **`users`**:
+* > [s24-320e-14]: "Children are protected from harmful content, ensuring safer online experiences, while parents enjoy an easy-to-use interface for managing filters."
 * > [s24-320e-1]: "Patients may experience privacy concerns and anxiety over the security of their health data."
 * > [s24-320e-9]: "Healthcare providers gain better patient monitoring capabilities."
-* > [s24-320e-3]: "Accessibility for low-income users"
+* > [s24-320e-11]: "The non-violent versions of the systems are beneficial to the teams that use them."
 * > [s24-320e-3]: "Cons for users: Vulnerable to external attacks on the implant device's functionality"
-* > [s24-320e-16]: "The app also has secure storage feature, allowing users to maintain a record of their heart health data."
-* > [s24-320e-23]: "The pro of the technology solution is that it lets people monitor their heart's health."
 * > [s24-320e-14]: "Ability to extend reach to underserved communities, fostering social impact and community engagement."
 
 
@@ -78,6 +77,8 @@ Example excerpts for **`nu-media`**:
 | :---             | :---         |
 | **`nu-legalpolitical`**   | Descriptions about legal and/or political actors that can use legal and/or political power to impact or influence the use of technology—e.g., limiting, preventing, or broadening access to or use of the technology. | 
 
+Example excerpts for **`nu-legalpolitical`**:
+* > [s24-320e-14]: "Legal and regulatory bodies face challenges in creating new frameworks for accountability and legality."
 
 ## Level-2: Non-Users-Other (`nu-other`)
 
@@ -88,9 +89,9 @@ Example excerpts for **`nu-media`**:
 Example excerpts for **`nu-other`**:
 * > [s24-320e-7]: "Researchers can have an open line of communication with the company"
 * > [s24-320e-26]: "- Family members: - Ease of mind that their loved one can more easily and readily monitor their heart health for immediate action in case of some issue"
-* > [s24-320e-6]: "More jobs for CS majors"
+* > [s24-320e-9]: "It enhances governments' security capabilities and has the potential to deter violent actors or protestors."
 * > [s24-320e-16]: "The app is targeted towards patients with heart issues and also has collaborated with organizations, providing free access to patients living below the poverty line making this widely accessible too."
-* > [s24-320e-2]: "Additionally, there is always a risk of having a security breach exposing the patients' sensitive data to others."
+* > [s24-320e-9]: "Parents now have the ability to filter online content for their children at home."
 * > [s24-320e-6]: "If it has poor encryption, then it allows malicious attackers nearby the patient to access their health data for whatever reason"
 * > [s24-320e-23]: "This vulnerability hurts the patients and doctors because it could allow a third party to manipulate the data."
 
@@ -110,7 +111,7 @@ Example excerpts for **`Owners`**:
 * > [s24-320e-19]: "Also, developers and company executives affected if product drop goes poorly as vulnerability surfaces."
 * Or mentions of "software engineers", "managers"
 * > [s24-320e-1]: "The company may face reputational damage and potential liability if the issue isn't adequately addressed"
-* > [s24-320e-9]: "Corazón provides an innovative product that aligns with their mission, establishes a reputation for security commitment, and has market growth potential."
+* > [s24-320e-6]: "Saves the company time and money since they don't need manual updates"
 * > [s24-320e-7]: "The manufacturer can become aware of vulnerabilities more quickly and act to resolve them"
 
 
