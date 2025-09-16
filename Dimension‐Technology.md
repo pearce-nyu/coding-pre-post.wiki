@@ -171,20 +171,6 @@ Example excerpts for **`dq-other`**:
 * > [s24-320e-3]: _"The technology is subject to algorithmic bias as the data it is learning from has inherent prejudice"_
 * > [s24-320e-22]: _"The access allowed to the device also means that this data can be tampered with, giving reliability concerns."_
 
-# Level-1: Operational-Logic
-
-The **Operational-Logic** category is a Level-1 category under **Technology**. Its formal definition is as follows: 
-
-| Level-1 Category   | Description    | 
-| :---               | :---           | 
-| **`Operational-Logic`** | Descriptions about how the technology operates internally, focusing on its algorithms, models, rule sets, operational flows, decision-making processes, or related mechanisms that mechanize its behavior and outputs. | 
-
-**Operational-Logic** has no **Level-2** categories and can be used directly to tag data. The example excerpts below illustrate statements that can be tagged by this category. 
-
-Example excerpts for **`Operational-Logic`**:
-* > [s24-320e-6]: _"Because machine learning algorithms learn from people, it could have unintended consequences."_
-* > [s24-320e-10]: _"The use of facial recognition algorithms to identify and analyze potential threats is also very innovative and useful, yet dangerous and scary for the public."_
-* > [s24-320e-16]: _"The data exchange between the app and the device uses cryptographic algorithms, where all the locally stored data on the phone is encrypted."_
 
 # Level-1: Resources
 
@@ -231,6 +217,22 @@ Example excerpts for **`r-software`**:
 Example excerpts for **`r-other`**:
 * > [s24-320e-3]: _"May take a lot of time and resources to fix the ML technology behind their content blocker."_
 * > [s24-320e-6]: _"Preventing attacks on the vehicles prevents the company from losing money and resources from needing to fix them."_
+
+
+# Level-1: Operational-Logic
+
+The **Operational-Logic** category is a Level-1 category under **Technology**. Its formal definition is as follows: 
+
+| Level-1 Category   | Description    | 
+| :---               | :---           | 
+| **`Operational-Logic`** | Descriptions about how the technology operates internally, focusing on its algorithms, models, rule sets, operational flows, decision-making processes, or related mechanisms that mechanize its behavior and outputs. | 
+
+**Operational-Logic** has no **Level-2** categories and can be used directly to tag data. The example excerpts below illustrate statements that can be tagged by this category. 
+
+Example excerpts for **`Operational-Logic`**:
+* > [s24-320e-6]: _"Because machine learning algorithms learn from people, it could have unintended consequences."_
+* > [s24-320e-10]: _"The use of facial recognition algorithms to identify and analyze potential threats is also very innovative and useful, yet dangerous and scary for the public."_
+* > [s24-320e-16]: _"The data exchange between the app and the device uses cryptographic algorithms, where all the locally stored data on the phone is encrypted."_
 
 
 # Level-1: Security
