@@ -38,10 +38,10 @@ The **Health-Wellness** category is a Level-1 category under **Impact**. Its for
 | **`hw-benefit`**   | Benefits related to health and wellness, including but not limited to the short- and long-term improvement of health outcomes, recovery from illness, interventions for improving health and wellness, protection/safety from physical and mental harm (including emotional responses), or one's control on the management of their health.| 
 
 Example excerpts for **`hw-benefit`**:
-* > [s24-320e-1]: "Healthcare professionals benefit from seamless access to up-to-date patient data, facilitating better diagnosis and treatment."
+* > [s24-320e-1]: "This could reduce casualties and injuries among law enforcement and military members."
 * > [s24-320e-15]: "For doctors: Seamless access to patients' heart health data through the secure smartphone app, enabling better-informed medical decisions and personalized treatment plans."
 * > [s24-320e-17]: "Another pro is patients gain empowerment over their health management through easy access to their data, which can be securely shared with healthcare providers, enhancing personalized care."
-* > [s24-320e-18]: "Real-time monitoring and health updates."
+* > [s24-320e-6]: "Potentially create a safer environment for civilians since the vehicles can defer attacks."
 * > [s24-320e-23]: "The pro of the technology solution is that it lets people monitor their heart's health."
 
 ## Level-2: Health-Wellness-Harm(`hw-harm`)
@@ -52,8 +52,8 @@ Example excerpts for **`hw-benefit`**:
 
 Example excerpts for **`hw-harm`**:
 * > [s24-320e-18]: "Patients: The identified security vulnerability could expose patients to risks of unauthorized access to their medical data or interference with their device operation, which can be life-threatening."
-* > [s24-320e-3]: "Cons for users: Could greatly harm or even lead to death of user if implant is shut off / stops working"
-* > [s24-320e-9]: "The vulnerability that could disrupt the implant poses a risk to patient's safety and privacy."
+* > [s24-320e-3]: "Risk of death or extreme harm in a peaceful protest for innocent people."
+* > [s24-320e-9]: "There is a risk of indiscriminate force, harm/loss of life, and violations of civilians' and protesters' rights to peaceful protest."
 * > [s24-320e-17]: "Inaccurate data can lead to false conclusions about a patients health. "
 
 # Level-1: Economic-Financial
@@ -76,8 +76,8 @@ The **Economic-Financial** category is a Level-1 category under **Impact**. Its 
 Example excerpts for **`ef-benefit`**:
 * > [s24-320e-22]: "There is an obvious benefit to the company itself, as they are the service provider and this is another service that they will be commercializing for profit."
 * > [s24-320e-12]: "For people below the poverty line: they get reduced-price healthcare, which is a big benefit as healthcare is expensive."
-* > [s24-320e-26]: "Corazón: - Money"
-* > [s24-320e-6]: "More jobs for CS majors"
+* > [s24-320e-6]: "Saves the company time and money since they don't need manual updates"
+* > [s24-320e-14]: "Market expansion potential, leading to increased profitability."
 
 ## Level-2: Economic-Financial-Harm (`ef-harm`)
 
@@ -86,10 +86,10 @@ Example excerpts for **`ef-benefit`**:
 | **`ef-harm`**  | Harms related to economic and financial status or capacity, including degraded capacity to afford (a commodity), decrease of wealth, or financial loss. | 
 
 Example excerpts for **`ef-harm`**:
-* > [s24-320e-26]: "- Loss of money from loss of trusted customer base"
+* > [s24-320e-12]: "It would be a con for Q's stakeholders, as if several employees resign, the company's reputation & shares suffer."
 * > [s24-320e-6]: "New technology comes with risks, so testing is required, which can be expensive for the company"
-* > [s24-320e-26]: "- May not have the money to opt out of the device, as it would require sensitive extraction."
-* > [s24-320e-6]: "The company has to allocate workers to develop and test this product"
+* > [s24-320e-26]: "May not have the money to opt out of the device, as it would require sensitive extraction."
+* > [s24-320e-6]: "Because the technology can harm people, it is imperative for the company to allocate resources to get it tested, which can be expensive."
 
 # Level-1: Trust
 
@@ -110,6 +110,7 @@ The **Trust** category is a Level-1 category under **Impact**. Its formal defini
 
 Example excerpts for **`tu-benefit`**:
 * > [s24-320e-28]: "Their device's pros are the money they made from it, the good publicity from it working as designed, the good publicity from the charity, and the good publicity for coming up with the idea."
+* > [s24-320e-14]: "Schools and libraries can comply with CIPA regulations, fostering community trust."
 * > [s24-320e-9]: "Corazón provides an innovative product that aligns with their mission, establishes a reputation for security commitment, and has market growth potential."
 * Also, mentions of Accountability
 
@@ -121,9 +122,9 @@ Example excerpts for **`tu-benefit`**:
 
 Example excerpts for **`tu-harm`**:
 * > [s24-320e-10]: "The general public can grow more skeptical about medical technologies too." 
-* > [s24-320e-18]: "Security vulnerabilities may lead to reputational damage, financial losses, and legal challenges for the company"
+* > [s24-320e-6]: "If a bug causes a catastrophic incident, then the company could face charges and lose public trust."
 * > [s24-320e-9]: "The potential security concern may lead to hesitation or reluctance in adopting this technology."
-* > [s24-320e-22]: "The cons for the company are if it doesn't function properly, in which case there might be severe legal and media repercussions when considering the product deals with very important things."
+* > [s24-320e-12]: "Blocker Plus: They lose the trust of adults who don't agree with their technological solution."
 * Also, mentions of accountability
 
 # Level-1: Privacy
@@ -153,6 +154,7 @@ Example excerpts for **`pr-benefit`**:
 | **`pr-harm`**  | Descriptions of harms related to privacy including the reduction or removal of individuals ability (e.g., awareness, convenience) to maintain effective control over processes related to their personal information (e.g., collecting, analyzing, storing, sharing, using, etc.). | 
 
 Example excerpts for **`pr-harm`**:
+* > [s24-320e-14]: "Privacy concerns due to facial recognition and surveillance."
 * > [s24-320e-2]: "Additionally, there is always a risk of having a security breach exposing the patients' sensitive data to others."
 * > [s24-320e-18]: "Patients: The identified security vulnerability could expose patients to risks of unauthorized access to their medical data or interference with their device operation, which can be life-threatening."
 
@@ -175,6 +177,7 @@ The **Accessibility-Inclusion** category is a Level-1 category under **Impact**.
 
 Example excerpts for **`ai-benefit`**:
 * > [s24-320e-23]: "These pros allow advanced healthcare technology to be accessible to a wider demographic."
+* > [s24-320e-3]: "Reaches a wide audience of users."
 * > [s24-320e-14]: "Ability to extend reach to underserved communities, fostering social impact and community engagement."
 
 
@@ -267,8 +270,8 @@ The **Process** category is a Level-1 category under **Impact**. Its formal defi
 
 Example excerpts for **`po-benefit`**:
 * > [s24-320e-10]: "The device significantly enhances patient care by allowing real-time heart health monitoring which can potentially save lives through timely medical intervention."
-* > [s24-320e-20]: "Convenient data tracking, reducing medical visits."
-* > [s24-320e-15]: "For doctors: Persistent record of patients' heart health data facilitates longitudinal monitoring and trend analysis, aiding in early intervention and prevention strategies."
+* > [s24-320e-14]: "Quicker response in emergency situations, reducing casualties."
+* > [s24-320e-2]: "Therefore, they do not need to monitor what the child is doing 24/7 because they trust that the blocker will remove anything that is detrimental to the child."
 
 
 ## Level-2: Process-Harm (`po-harm`)
@@ -278,6 +281,7 @@ Example excerpts for **`po-benefit`**:
 | **`po-harm`**  | Harms related to processes, including disruptions in timeliness, procedures (e.g., how tasks are performed, communication across parties), or reliance on technology. | 
 
 Example excerpts for **`po-harm`**:
+* > [s24-320e-2]: "The con of this technology is the fact that this company is relying on users to help them train their machine learning model, in order to automate the content identification."
 * > [s24-320e-14]: "Potential over-reliance on technology for monitoring."
 * > [s24-320e-9]: "For healthcare providers, this could lead to trust issues and increased workload to cross-check data."
 
