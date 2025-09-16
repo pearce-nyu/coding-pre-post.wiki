@@ -51,7 +51,7 @@ Example excerpts for **`i-modality`**:
 
 Example excerpts for **`i-usability`**:
 * > [s24-320e-1]: _"Patients gain enhanced monitoring and control of their heart health through a user-friendly smartphone app, improving early detection and management of heart conditions"_
-* > [s24-320e-6]: _"Allows the patient to have a more comfortable experience of recording their heart health"_
+* > [s24-320e-3]: _"User-friendly and easy to navigate controls"_
 * > [s24-320e-18]: _"The ease of use and ability to share data with doctors improve patient care."_
 
 
@@ -80,7 +80,7 @@ The **Data-Process** category is a Level-1 category under **Technology**. Its fo
 | **`dp-collection`** | Descriptions about data collection processes including determining what data to collect, identifying sources (e.g., who to collect data from), and deciding on methods of collection. | 
 
 Example excerpts for **`dp-collection`**:
-* > [s24-320e-3]: _"Pros for medical professionals: Can advise patient using the data collected remotely"_
+* > [s24-320e-9]: _"Blocker Plus developers benefit from a novel machine-learning approach to content filtering, user feedback for model refinement, and potential market expansion."_
 * > [s24-320e-15]: _"Medical professionals: The identified vulnerability raises concerns about the integrity and reliability of the heart health data collected and shared through Corazón's technology."_
 
 
@@ -168,7 +168,7 @@ Example excerpts for **`dq-consistency`**:
 
 Example excerpts for **`dq-other`**:
 * > [s24-320e-6]: _"Manipulated data could cause incorrect diagnoses from the doctors to the patient"_
-* > [s24-320e-14]: _"Risks to data integrity from system vulnerabilities."_
+* > [s24-320e-3]: _"The technology is subject to algorithmic bias as the data it is learning from has inherent prejudice"_
 * > [s24-320e-22]: _"The access allowed to the device also means that this data can be tampered with, giving reliability concerns."_
 
 # Level-1: Operational-Logic
@@ -183,7 +183,8 @@ The **Operational-Logic** category is a Level-1 category under **Technology**. I
 
 Example excerpts for **`Operational-Logic`**:
 * > [s24-320e-6]: _"Because machine learning algorithms learn from people, it could have unintended consequences."_
-* > [s24-320e-3]: _"Technology is subject to algorithmic bias."_
+* > [s24-320e-10]: _"The use of facial recognition algorithms to identify and analyze potential threats is also very innovative and useful, yet dangerous and scary for the public."_
+* > [s24-320e-16]: _"The data exchange between the app and the device uses cryptographic algorithms, where all the locally stored data on the phone is encrypted."_
 
 # Level-1: Resources
 
@@ -211,6 +212,9 @@ Example excerpts for **`r-hardware`**:
 | :---             | :---         |
 | **`r-software`**   | Descriptions about software resources that are needed to process and execute operations, including but not limited to SaaS, APIs, or other external software tools/resources. | 
 
+Example excerpts for **`r-software`**:
+* > [s24-320e-20]: _"Addressing security vulnerabilities and implementing firmware updates may require additional time and resources from medical professionals."_
+
 
 ## Level-2: Resources-Natural-Resources (`r-natural-resources`)
 
@@ -226,6 +230,7 @@ Example excerpts for **`r-hardware`**:
 
 Example excerpts for **`r-other`**:
 * > [s24-320e-3]: _"May take a lot of time and resources to fix the ML technology behind their content blocker."_
+* > [s24-320e-6]: _"Preventing attacks on the vehicles prevents the company from losing money and resources from needing to fix them."_
 
 
 # Level-1: Security
@@ -240,7 +245,7 @@ The **Security** category is a Level-1 category under **Technology**. Its formal
 
 Example excerpts for **`Security`**:
 * > [s24-320e-3]: _"Pros for users: Incorporated data encryption algorithms between phone and implant"_
-* > [s24-320e-14]: _"Convenience of wireless monitoring, secure data storage for easy access, and affordability for underserved communities."_
+* > [s24-320e-6]: _"It allows activists to manipulate the blocklist, filtering out things they don't like."_
 * > [s24-320e-19]: _"Pro: security measures to maintain only short-range wireless contact"_
 * > [s24-320e-24]: _"There are security risks with the wireless connectivity which could allow commands to be manipulated and mislead a user."_
 
@@ -271,7 +276,7 @@ The **Bug** category is a Level-1 category under **Technology**. Its formal defi
 **Bug** has no **Level-2** categories and can be used directly to tag data. The example excerpts below illustrate statements that can be tagged by this category. 
 
 Example excerpts for **`Bug`**:
-* > [s24-320e-28]: _"Cons for the users: There is a bug in the security of the app/product, so their very personal data is vulnerable."_
+* > [s24-320e-10]: _"Civilians might suffer from errors in facial recognition."_
 * > [s24-320e-3]: _"Cons for company: This vulnerability can lead to the loss of new and upcoming technology with many benefits"_
 * > [s24-320e-15]: _"Patients: No fall back options in case of security breach of the device or malfunction"_
 
