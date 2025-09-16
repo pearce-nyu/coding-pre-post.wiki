@@ -30,6 +30,8 @@ The **Individual** category is a Level-1 category under **Impact-Scope**. Its fo
 
 **Individual** has no **Level-2** categories and can be used directly to tag data.
 
+Example excerpts for **`Individuals`**:
+* > [s24-320e-9]: "[...], non-lethal response mechanisms for dealing with individuals deemed threatening, ability to send in one of these vehicles instead of putting a human in dangerous situations."
 
 # Level-1: Community-Group
 
@@ -42,6 +44,7 @@ The **Community-Group** category is a Level-1 category under **Impact-Scope**. I
 **Community-Group** has no **Level-2** categories and can be used directly to tag data. The example excerpts below illustrate statements that can be tagged by this category.  
 
 Example excerpts for **`Community-Group`**:
+* > [s24-320e-3]: "Ensure that military and police members remain protected from conflict."
 * > [s24-320e-9]: "For patients, it poses privacy concerns and potential health risks if the data is tempered with."
 * > [s24-320e-12]: "There is also the probability that shareholders may drop out owing to the security risks, and that Corazon's reputation will be damaged."
 
