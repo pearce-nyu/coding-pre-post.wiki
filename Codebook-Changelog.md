@@ -1,0 +1,1 @@
+This page contains the changelogs for updates to the codebook, marked by the dates of the updates and the specific items that have been changed in the codebook. 
